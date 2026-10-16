@@ -1,4 +1,6 @@
-**[STOCKings 使用說明](Home)**
+**[中文](Home)** ｜ **[English](Home-English)**
+
+<details open><summary><b>中文</b></summary>
 
 **入門**
 
@@ -52,3 +54,62 @@
 - [搬舊版的資料過來](%E6%90%AC%E8%88%8A%E7%89%88%E7%9A%84%E8%B3%87%E6%96%99%E9%81%8E%E4%BE%86)
 - [備份](%E5%82%99%E4%BB%BD)
 - [解除安裝](%E8%A7%A3%E9%99%A4%E5%AE%89%E8%A3%9D)
+
+</details>
+
+<details><summary><b>English</b></summary>
+
+**Introduction**
+
+- [What this is](What-this-is)
+- [Getting started](Getting-started)
+
+**Start recording: three steps**
+
+- [Step 1: Create an instrument](Step-1-Create-an-instrument)
+- [Step 2: Record a trade](Step-2-Record-a-trade)
+- [Step 3: Record dividends and stock dividends](Step-3-Record-dividends-and-stock-dividends)
+
+**More trades and records**
+
+- [Lending: lend out for fees and short sell](Lending-lend-out-for-fees-and-short-sell)
+- [IPO subscriptions: lottery, auctions and employee subscription](IPO-subscriptions-lottery-auctions-and-employee-subscription)
+- [Regular investing and dividend reinvestment](Regular-investing-and-dividend-reinvestment)
+- [Pledge loans](Pledge-loans)
+- [Investment journal](Investment-journal)
+- [Futures and options](Futures-and-options)
+
+**Accounts and foreign currency**
+
+- [Securities and cash accounts](Securities-and-cash-accounts)
+- [Foreign currency: how US stocks are counted](Foreign-currency-how-US-stocks-are-counted)
+
+**Reading reports**
+
+- [Reading reports](Reading-reports)
+- [Glossary](Glossary)
+
+**Account and settings**
+
+- [Account and cash](Account-and-cash)
+- [Settings](Settings)
+- [Keys you apply for yourself](Keys-you-apply-for-yourself)
+
+**Data**
+
+- [Data check](Data-check)
+- [Import and export](Import-and-export)
+- [Moving between pages by URL](Moving-between-pages-by-URL)
+
+**Troubleshooting**
+
+- [FAQ](FAQ)
+
+**Updating, backing up and removing**
+
+- [Check for updates](Check-for-updates)
+- [Bring over older data](Bring-over-older-data)
+- [Backup](Backup)
+- [Uninstall](Uninstall)
+
+</details>

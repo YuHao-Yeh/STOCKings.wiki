@@ -1,3 +1,5 @@
+[English](Home-English)
+
 # STOCKings 使用說明
 
 STOCKings 是在你自己電腦上跑的投資記帳與資產管理程式：台股、美股、基金、債券、借券、融資融券、期貨選擇權都能記，
