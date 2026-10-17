@@ -34,7 +34,7 @@ Sub-brokerage usually has a USD settlement account: money from selling US stocks
 each calculate holdings value, cash, total assets, net deposits, total return and XIRR in their own currency, without conversion. An exchange or buying US stocks with a TWD account counts as money in and out between the two.
 The USD part's return does not include exchange-rate movement; for the effect of the exchange rate look at the TWD summary cards.
 
-**View in dollars**: beside "Amounts in TWD" above the summary cards there is a **TWD / USD** switch (it appears only when viewing all with US stocks or USD cash). Switched to USD, summary cards and the asset trend are all in dollars:
+**View in dollars**: on the line below "Amounts in TWD" above the summary cards there is a **Show in: TWD / USD** switch; the selected one is highlighted (it appears only when viewing all with US stocks or USD cash). In USD, the rate is shown beside it as "today 1 USD = 32.410 TWD" (how many TWD one dollar buys). Switched to USD, summary cards and the asset trend are all in dollars:
 what has already happened (deposits, withdrawals, dividends, realized profit, the purchase cost of Taiwan stocks) uses that day's rate, market value and cash use today's rate, and US stocks and USD cash use their own currency directly.
 So when Taiwan stocks gain but the TWD weakens, viewed in dollars it may be a loss — the difference from the TWD view is the exchange-rate movement.
 

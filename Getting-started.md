@@ -17,7 +17,7 @@ Pick one edition. **Where your data lives** matters: backups and moving to a new
 | --- | --- | --- | --- |
 | Windows 10 / 11 | Installer | Run `STOCKings-Setup-version.exe` and follow the screens (no administrator rights needed), then open it from the Start menu or the desktop shortcut | `%APPDATA%\STOCKings` (type `%APPDATA%` in the File Explorer address bar) |
 | Windows 10 / 11 | Portable | Unzip, then double-click `STOCKings.exe` in the folder; you can carry it on a USB drive | the `data` folder next to it |
-| macOS | App | Unzip, drag `STOCKings.app` into Applications and open it. Apple Silicon (M1 and later) uses `macos-arm64`, Intel uses `macos-x86_64` (Apple menu → "About This Mac", look at "Chip") | `~/Library/Application Support/STOCKings` |
+| macOS | App | Open the `.dmg`, drag `STOCKings.app` onto the Applications folder next to it, then open it. Apple Silicon (M1 and later) uses `macos-arm64`, Intel uses `macos-x86_64` (Apple menu → "About This Mac", look at "Chip") | `~/Library/Application Support/STOCKings` |
 | Linux (Ubuntu 24.04, Debian 13 or newer) | Installer (.deb) | `sudo apt install ./stockings_version_amd64.deb` (it installs the packages it needs), then open it from the applications menu; remove it with `sudo apt remove stockings` | `~/.local/share/STOCKings` |
 | Linux | Portable | Unzip and run `STOCKings` in the folder; the system needs WebKitGTK and a CJK font first (Ubuntu: `sudo apt install gir1.2-webkit2-4.1 libgirepository-2.0-0 fonts-noto-cjk`) | the `data` folder next to it |
 
