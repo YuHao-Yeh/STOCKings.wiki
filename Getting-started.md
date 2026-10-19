@@ -26,7 +26,14 @@ The desktop editions open a window, and closing the window ends the program. To 
 > **macOS says it cannot open the app (no Apple signature)?**
 >
 > Click "Done", go to **System Settings → Privacy & Security, scroll down and click "Open Anyway"**, then enter your password.
-> This is the system's default protection for programs without a paid signature, and you only do it once. Since macOS 15 Sequoia, right-click → "Open" no longer skips this step.
+> This is the system's default protection for programs without a paid signature, and you do it once per version (it asks again after you update). Since macOS 15 Sequoia, right-click → "Open" no longer skips this step.
+>
+> **After an update, macOS asks whether "STOCKings wants to use confidential information stored in your keychain"?**
+>
+> Enter your login password and click **"Always Allow"**. The database key is kept in the keychain, and the new version has a different signature, so the system checks again.
+> If you clicked "Deny" by mistake, STOCKings shows the unlock screen: paste your recovery key to open it, and no data is lost.
+>
+> **You can also run it straight from the .dmg**, but to remove it with "Uninstall" under "Manage → Settings", first drag STOCKings to Applications and open it from there (the copy inside the .dmg cannot be deleted).
 >
 > **Windows shows a blue "Windows protected your PC"?**
 >
@@ -55,7 +62,7 @@ and keep the demo account just for reference. For safety, once an account exists
 The desktop editions (installer, portable, macOS app) end when you close the window. For the launcher edition run **"Stop STOCKings"** in the same folder (`.bat` on Windows, `.command` on macOS, `.sh` on Linux); it is fine not to, because it uses very little and does not start by itself after a reboot.
 
 **After you close it and open it again, you sign in again.** This is deliberate: closing the program is the same as signing out,
-so the next person to open the browser does not see your ledger straight away. Tick **"Remember this account on this computer"** when you sign in (or create an account) and the sign-in page lists it; one click fills in the email and you only retype the password. If you do not tick it, neither the sign-in page nor the account menu shows it, so other people on the same computer cannot see who has signed in. To cancel it later (or add it afterwards), use the "Remember this account on this computer" switch under **"Manage → Account → Profile"**; the × next to other accounts in the top-right account menu removes one too, after asking you to confirm. Sign-in is at `/login` and account creation at `/register`, and you can switch between them with the back button.
+so the next person to open the browser does not see your ledger straight away. Tick **"Remember this account on this computer"** when you sign in (or create an account) and the sign-in page lists it; one click fills in the email and you only retype the password. If you do not tick it, neither the sign-in page nor the account menu shows it, so other people on the same computer cannot see who has signed in, and the sign-in page does not fill in the email. To cancel it later (or add it afterwards), use the "Remember this account on this computer" switch under **"Manage → Account → Profile"**; the × next to other accounts in the top-right account menu removes one too, after asking you to confirm. Once an account is no longer remembered, or is deleted, the sign-in page stops filling in its email. Every password field has an eye on its right: **hold** it to see what you typed, let go to hide it again. Sign-in is at `/login` and account creation at `/register`, and you can switch between them with the back button.
 
 If typing the password every time is a nuisance, tick **"Remember email and password"** when you sign in: afterwards, on this computer's sign-in page,
 click the account and press "Sign in". The password itself is not stored; what is stored is a sign-in credential you can cancel at any time:
@@ -66,7 +73,9 @@ click the account and press "Sign in". The password itself is not stored; what i
 
 Only tick it on your own computer, never on a shared one.
 
-**After five wrong passwords in a row you must wait five minutes before trying again** (the screen tells you how long is left). This stops programs from guessing passwords endlessly.
+**After five wrong passwords in a row that account must wait five minutes before trying again** (the screen tells you how long is left; other accounts can still sign in). This stops programs from guessing passwords endlessly.
+If no account on this computer uses the email you typed, the page says so directly, with a "Create account" button next to it, and it does not count as a wrong attempt; so "Wrong password" means the email is right and the password is not. After too many unknown emails and new accounts in total (20), the page asks you to try again in 5 minutes; signing in with the right password still works meanwhile.
+Switching between signing in and creating an account clears the email and password (the "Create account" button next to "no account" keeps the email you typed); **creating an account asks for the password twice**, and nothing is created if the two differ.
 
 **Password rules** (when creating an account, changing or resetting a password): at least 12 characters, mixing at least three of lowercase, uppercase, digits and symbols;
 it cannot be a common password, one repeated character or a run of characters (aaaa, 1234), and cannot contain the part of your email before the @ or your display name. While you type, the list underneath ticks off as you comply, and a **strength bar** (weak, fair, strong, very strong) shows an estimated brute-force time
