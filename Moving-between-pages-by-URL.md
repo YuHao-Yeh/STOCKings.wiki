@@ -2,7 +2,7 @@ Every tab has its own address, so the browser's **back / forward buttons work no
 
 | Address | What you see |
 | --- | --- |
-| `localhost:8000/portfolio` | Holdings → Positions (`/overview` is the overview) |
+| `localhost:8000/portfolio` | Holdings → Positions (`/overview` is the dashboard) |
 | `localhost:8000/trades` | Trades |
 | `localhost:8000/stock/14` | Stock detail, opening that instrument directly (`/chart/14` is its technical analysis) |
 | `localhost:8000/yearly?year=2024` | Statistics by year, with 2024's detail expanded directly |

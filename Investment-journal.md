@@ -22,4 +22,4 @@ Exports (CSV, Excel) carry the journal's text, but **pictures travel only with c
 
 ---
 
-← [Pledge loans](Pledge-loans) ｜ [Contents](Home-English) ｜ [Futures and options](Futures-and-options) →
+← [Watchlist](Watchlist) ｜ [Contents](Home-English) ｜ [Futures and options](Futures-and-options) →

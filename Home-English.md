@@ -20,7 +20,7 @@ the "STOCKings Illustrated Tutorial" (one screenshot per step for every feature)
 
 - **[What this is](What-this-is)** — a ledger that runs only on your own computer, and what it works out for you
 - **[Getting started](Getting-started)** — downloading and installing, creating an account and signing in, two-step verification, database encryption
-  - [Downloading and installing](Getting-started#downloading-and-installing) · [Signing in](Getting-started#signing-in) · [Closing](Getting-started#closing) · [Two-step verification](Getting-started#two-step-verification) · [Passkey (sign in without a password)](Getting-started#passkey-sign-in-without-a-password) · [Database encryption and the recovery key](Getting-started#database-encryption-and-the-recovery-key) · [Opening it again later](Getting-started#opening-it-again-later)
+  - [Downloading and installing](Getting-started#downloading-and-installing) · [Signing in](Getting-started#signing-in) · [Closing](Getting-started#closing) · [Two-step verification](Getting-started#two-step-verification) · [Passkey (sign in without a password)](Getting-started#passkey-sign-in-without-a-password) · [Sign in with Google](Getting-started#sign-in-with-google) · [Database encryption and the recovery key](Getting-started#database-encryption-and-the-recovery-key) · [Opening it again later](Getting-started#opening-it-again-later)
 
 ## Start recording: three steps
 
@@ -38,6 +38,8 @@ the "STOCKings Illustrated Tutorial" (one screenshot per step for every feature)
   - [Employee subscription](IPO-subscriptions-lottery-auctions-and-employee-subscription#employee-subscription) · [Employee stock options and restricted stock](IPO-subscriptions-lottery-auctions-and-employee-subscription#employee-stock-options-and-restricted-stock) · [Deferral](IPO-subscriptions-lottery-auctions-and-employee-subscription#deferral)
 - **[Regular investing and dividend reinvestment](Regular-investing-and-dividend-reinvestment)** — automatic monthly buys, reinvesting dividends
 - **[Pledge loans](Pledge-loans)** — borrow against your holdings (general-purpose securities-backed loans)
+- **[Watchlist](Watchlist)** — Taiwan stocks you follow without holding them
+  - [Market layout](Watchlist#market-layout) · [Scheduled AI tasks](Watchlist#scheduled-ai-tasks) · [Trading status and positioning](Watchlist#trading-status-and-positioning) · [Dispositions and alerts](Watchlist#dispositions-and-alerts) · [Company announcements](Watchlist#company-announcements) · [Screener](Watchlist#screener) · [Market pulse and sectors](Watchlist#market-pulse-and-sectors)
 - **[Investment journal](Investment-journal)** — the reasons and lessons behind each decision
 - **[Futures and options](Futures-and-options)** — margin account, positions and equity
 
@@ -50,7 +52,7 @@ the "STOCKings Illustrated Tutorial" (one screenshot per step for every feature)
 ## Reading reports
 
 - **[Reading reports](Reading-reports)** — holdings, statistics by year, returns, technical analysis, backtests, tax summary
-  - [Holdings: Overview, Positions, Allocation](Reading-reports#holdings-overview-positions-allocation) · [Look back](Reading-reports#look-back) · [Stock detail](Reading-reports#stock-detail) · [Trades](Reading-reports#trades) · [Statistics by year](Reading-reports#statistics-by-year) · [Returns](Reading-reports#returns) · [Technical analysis](Reading-reports#technical-analysis) · [Dividend records](Reading-reports#dividend-records) · [Exchange rates](Reading-reports#exchange-rates) · [Calculator](Reading-reports#calculator) · [Funds](Reading-reports#funds) · [Bonds](Reading-reports#bonds) · [Investment scope (Taiwan only or US only)](Reading-reports#investment-scope-taiwan-only-or-us-only) · [Currency exchange calculator](Reading-reports#currency-exchange-calculator) · [Backtest](Reading-reports#backtest) · [Tax summary](Reading-reports#tax-summary)
+  - [Dashboard, Holdings: Positions, Analysis: Allocation](Reading-reports#dashboard-holdings-positions-analysis-allocation) · [Look back](Reading-reports#look-back) · [Stock detail](Reading-reports#stock-detail) · [Trades](Reading-reports#trades) · [Statistics by year](Reading-reports#statistics-by-year) · [Returns](Reading-reports#returns) · [Technical analysis](Reading-reports#technical-analysis) · [Dividend records](Reading-reports#dividend-records) · [Exchange rates](Reading-reports#exchange-rates) · [Calculator](Reading-reports#calculator) · [Funds](Reading-reports#funds) · [Bonds](Reading-reports#bonds) · [Warrants](Reading-reports#warrants) · [Investment scope (Taiwan only or US only)](Reading-reports#investment-scope-taiwan-only-or-us-only) · [Currency exchange calculator](Reading-reports#currency-exchange-calculator) · [Backtest](Reading-reports#backtest) · [Tax summary](Reading-reports#tax-summary)
 - **[Glossary](Glossary)** — average cost, break-even, first in first out, annualized return
   - [Average cost vs cost per share after dividends](Glossary#average-cost-vs-cost-per-share-after-dividends) · [Break-even](Glossary#break-even) · [Unrealized P&L vs net unrealized](Glossary#unrealized-pl-vs-net-unrealized) · [Realised P&L](Glossary#realised-pl) · [First in, first out (FIFO)](Glossary#first-in-first-out-fifo) · [Compensation](Glossary#compensation) · [Total return vs annualized return](Glossary#total-return-vs-annualized-return) · [Fee rules (Taiwan stocks)](Glossary#fee-rules-taiwan-stocks)
 
@@ -67,7 +69,7 @@ the "STOCKings Illustrated Tutorial" (one screenshot per step for every feature)
 
 - **[Data check](Data-check)** — find what may be wrong or missing
 - **[Import and export](Import-and-export)** — broker files, TDCC passbook, dividend reconciliation, Excel / CSV
-  - [Broker file import](Import-and-export#broker-file-import) · [TDCC passbook (PDF)](Import-and-export#tdcc-passbook-pdf) · [Dividend reconciliation (Ministry of Finance income data)](Import-and-export#dividend-reconciliation-ministry-of-finance-income-data) · [Export](Import-and-export#export) · [Import](Import-and-export#import) · [Three things to watch](Import-and-export#three-things-to-watch) · [Forgot what a field needs?](Import-and-export#forgot-what-a-field-needs)
+  - [Broker file import](Import-and-export#broker-file-import) · [TDCC passbook (PDF)](Import-and-export#tdcc-passbook-pdf) · [Yuanta CMA statement (PDF)](Import-and-export#yuanta-cma-statement-pdf) · [Dividend reconciliation (Ministry of Finance income data)](Import-and-export#dividend-reconciliation-ministry-of-finance-income-data) · [Export](Import-and-export#export) · [Import](Import-and-export#import) · [Three things to watch](Import-and-export#three-things-to-watch) · [Forgot what a field needs?](Import-and-export#forgot-what-a-field-needs)
 - **[Moving between pages by URL](Moving-between-pages-by-URL)** — every tab has its own address, and the browser's back and forward buttons work
 
 ## Troubleshooting

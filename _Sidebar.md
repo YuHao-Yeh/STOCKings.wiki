@@ -19,6 +19,7 @@
 - [新股申購：抽籤與競拍](%E6%96%B0%E8%82%A1%E7%94%B3%E8%B3%BC%EF%BC%9A%E6%8A%BD%E7%B1%A4%E8%88%87%E7%AB%B6%E6%8B%8D)
 - [定期定額與股息再投入](%E5%AE%9A%E6%9C%9F%E5%AE%9A%E9%A1%8D%E8%88%87%E8%82%A1%E6%81%AF%E5%86%8D%E6%8A%95%E5%85%A5)
 - [質押借款（不限用途款項借貸）](%E8%B3%AA%E6%8A%BC%E5%80%9F%E6%AC%BE%EF%BC%88%E4%B8%8D%E9%99%90%E7%94%A8%E9%80%94%E6%AC%BE%E9%A0%85%E5%80%9F%E8%B2%B8%EF%BC%89)
+- [自選清單](%E8%87%AA%E9%81%B8%E6%B8%85%E5%96%AE)
 - [投資日誌](%E6%8A%95%E8%B3%87%E6%97%A5%E8%AA%8C)
 - [期貨與選擇權](%E6%9C%9F%E8%B2%A8%E8%88%87%E9%81%B8%E6%93%87%E6%AC%8A)
 
@@ -76,6 +77,7 @@
 - [IPO subscriptions: lottery, auctions and employee subscription](IPO-subscriptions-lottery-auctions-and-employee-subscription)
 - [Regular investing and dividend reinvestment](Regular-investing-and-dividend-reinvestment)
 - [Pledge loans](Pledge-loans)
+- [Watchlist](Watchlist)
 - [Investment journal](Investment-journal)
 - [Futures and options](Futures-and-options)
 

@@ -12,11 +12,20 @@ If the start date is in the past, earlier debits are filled in as pending.
 
 **Pending**: the estimated price is that day's close and the shares are what this money buys (fee included, not exceeding the amount). Fill in the trade price, shares and fee from the statement,
 and what you leave empty uses the pre-filled values. If the debit did not happen click **"Skip"**. Entries not handled three days after the debit day are marked "Debit may have failed".
+A confirmed buy takes the money out of the cash account on the **debit day** (not T+2 after the trade): the broker debits a fixed amount on that day and refunds the unused part the same day, so the statement shows the debit and the refund on one date, and the difference is the trade amount plus fee.
+**A Yuanta example** (Taiwan regular plan, five periods checked for June–October 2026): the debit is "amount per period + 1" (e.g. 30,001); the trade value is "shares × trade price" with the decimals dropped, plus a fee of 1, and the rest is refunded the same day. So enter 1 as the fixed fee per period. **Yuanta decides the number of shares itself**, often a few fewer than the trade price allows (in August the trade price was 106.64, so 30,000 would buy 281 shares, but it bought 276); the pre-filled shares are only an estimate, so correct them from the trade confirmation.
+**Yuanta sub-brokerage (US regular plans)** works differently: each period sets a cap in NT$ (e.g. 6,000); after the trade only the NT$ actually settled is debited, with no debit-then-refund, on the day after the trade. For example one period traded US$177.00 with a fee of US$0.18 (0.1%), settled US$177.18 and debited NT$5,763 (Yuanta's FX rate about 32.53). When adding the plan, set "Amount currency" to **NT$ (cap per period)** and the amount to 6,000: pending entries convert it at the day's rate to estimate units; when confirming, enter the trade price, units and fee from the details plus the **NT$ debited** (that line in the statement), and the FX rate becomes "NT$ ÷ settled amount", so the cash account is debited exactly that.
 
 **Trades already imported match automatically**: if you already imported that buy from a broker file or the TDCC passbook, a buy of the same instrument and account within five days of the debit day
 and with an amount differing by less than ten percent is marked straight as that period and no longer appears under pending.
 
-**A plan can be changed**: the amount per period and debit days are changed in the table itself (only later debits use the new ones); while paused no pending entries appear and none are filled in after resuming;
+**A plan can be changed, with a history**: click the clock button on the plan's row to open its **change history**
+(each set of settings with the date it took effect; the first is the start). To change the amount per period, debit days or fixed fee, fill in the new values
+and an **effective date** and click **Record change**: debits from that day on use the new settings, earlier ones keep the old. The date may be in the future
+(e.g. "10,000 from next month"); until then the table shows the current amount with "10,000 from …" below it. A change recorded by mistake can be deleted,
+and that period goes back to the previous settings. Pending entries already shown and confirmed buys are not changed (fix a pending entry when confirming it).
+The security and the brokerage account cannot be changed: end the plan and add a new one.
+While paused no pending entries appear and none are filled in after resuming;
 ending means no more debits from today on. Deleting a plan does not delete buys already recorded.
 
 **Dividend reinvestment**: when recording a dividend tick **"Reinvest"** (under Instruments you can set it as this instrument's default, and dividends brought in by corporate-action reminders follow that setting too).

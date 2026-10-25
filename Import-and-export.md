@@ -2,11 +2,12 @@
 
 1. [Broker file import](#broker-file-import)
 2. [TDCC passbook (PDF)](#tdcc-passbook-pdf)
-3. [Dividend reconciliation (Ministry of Finance income data)](#dividend-reconciliation-ministry-of-finance-income-data)
-4. [Export](#export)
-5. [Import](#import)
-6. [Three things to watch](#three-things-to-watch)
-7. [Forgot what a field needs?](#forgot-what-a-field-needs)
+3. [Yuanta CMA statement (PDF)](#yuanta-cma-statement-pdf)
+4. [Dividend reconciliation (Ministry of Finance income data)](#dividend-reconciliation-ministry-of-finance-income-data)
+5. [Export](#export)
+6. [Import](#import)
+7. [Three things to watch](#three-things-to-watch)
+8. [Forgot what a field needs?](#forgot-what-a-field-needs)
 
 
 ## Broker file import
@@ -57,6 +58,17 @@ choose which securities account to record to, and click **"Read"**:
 
 **Whether to remember the password**: by default it is not remembered and you enter it each time. Ticking "Remember password" stores it in this computer's credential manager (Windows Credential Manager, the macOS keychain),
 so next time you can leave it empty; **"Forget password"** beside it deletes it at any time. "Remove everything" when uninstalling deletes it too. The password is never stored in STOCKings' database or any file.
+
+## Yuanta CMA statement (PDF)
+
+The Yuanta app or website issues a "**transaction history**" PDF for the CMA (the broker only gives PDFs). At the bottom of "Records → Cash ledger", under
+**"Import a Yuanta CMA statement"**, choose the cash account to reconcile (the CMA by default) and the file; enter the password if it has one (it only opens the file and is not kept), then press **"Read and reconcile"**:
+
+- Each line is marked: **Recorded** (the ledger has the same kind with a close date and the same amount), **Can import**, **Not recorded** or **Skipped**
+- **Deposits, withdrawals and half-yearly interest** are plain cash: unrecorded ones can be ticked and imported with "Import ticked". Reading the file again shows them as "Recorded", so nothing is entered twice
+- **Dividends, compensation (lent-share dividends), lending income, share purchases, regular plans and sub-brokerage debits** are only checked: the CMA has just the net amount, without per-share amounts, ex-dates or trade details,
+  so a correct record cannot be built. Unrecorded ones say which page to add them on (Dividends, Lending, Trades, Regular investing). A regular plan is checked as that day's "debit − refund"
+- At the top, the **closing balance in the PDF** is compared with the app's cash account balance on the same day; it also warns if the totals read do not match the PDF's totals line
 
 ## Dividend reconciliation (Ministry of Finance income data)
 

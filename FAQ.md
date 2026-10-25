@@ -35,8 +35,11 @@ so there is no "cache not updated" problem; only prices are cached, for 15 minut
 
 ## I want to start over
 
-To clear just one account (for example the demo account): sign in to that account, go to "Delete this account" at the bottom of "Manage → Account",
-enter the password and tick "I understand this cannot be undone". Only that account and its data are deleted, and other accounts are unaffected. **Signing out does not delete data**; it only ends the signed-in state.
+To clear only your data and keep the account: go to **"Clear my data"** under "Manage → Account", enter your password and tick "I understand this can’t be undone".
+Trades, dividends, cash, holdings, brokerage and cash accounts, the journal and all other records are deleted, back to a freshly created account (with a default brokerage account); the account, password, two-step verification, passkeys and settings (keys, language, display) stay, and other accounts are unaffected.
+
+To remove the account too (for example the demo account): sign in to that account, go to "Delete this account" at the bottom of "Manage → Account",
+enter the password and tick "I understand this cannot be undone" (an account created with Google with no local password yet must set one under "Manage → Account → Password" first; your Google password can't be used). Only that account and its data are deleted, and other accounts are unaffected. **Signing out does not delete data**; it only ends the signed-in state.
 
 
 ## Can several people use it together

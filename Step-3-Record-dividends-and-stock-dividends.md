@@ -30,7 +30,7 @@ click "Skip" for the ones you do not want to see again.
 - Under **"Settings → Corporate actions"** you can set cash dividends, stock dividends, splits and capital reductions separately to **No reminder / Ask me to confirm / Enter automatically**
   (capital reductions always need confirmation). Those set to automatic are recorded right after each sign-in, and a note at the bottom right tells you how many were recorded
 - A split brought in this way is the same as one you add yourself under "Instruments → Stock splits": it appears there, and the pre-split shares, cost and reference price are all converted
-- Taiwan data comes from FinMind (in commercial mode the TWSE and TPEx ex-rights/dividend notice tables are used instead: only ex-dates, accumulated on this computer from the day you start using it), US data from Yahoo Finance; if you enter your own Tiingo key under "Settings → Data sources", US data comes from Tiingo instead (dividends are the actual amount paid per share at the time)
+- Taiwan data comes from FinMind (in commercial mode the TWSE and TPEx ex-rights/dividend notice tables are used instead: only ex-dates, accumulated on this computer from the day you start using it; for TPEx stocks the TPEx calculation results replace the notice on the ex-date; splits and capital reductions have no source licensed for commercial use, so record them under "Corporate events"), US data from Yahoo Finance; if you enter your own Tiingo key under "Settings → Data sources", US data comes from Tiingo instead (dividends are the actual amount paid per share at the time)
 
 ## Cash dividends
 
@@ -47,6 +47,13 @@ The grey number in the cash and stock dividend fields is the **dividend announce
 
 **Tax withheld** and **fee** are entered separately: tax withheld is income tax deducted (such as the 30% on US stocks, which you can credit when filing), the fee is the broker's transfer fee and the **NHI supplementary premium**
 (for example a fee of 10). Both are deducted from the amount received, but the fee is not treated as tax already paid. Leave both empty to use the securities account's settings (the faint numbers in the fields).
+
+**Tax refunds**: brokers sometimes refund part of the tax withheld from US dividends later (for example ETF qualified dividends, foreign-source adjustments, sub-brokerage refunds). Tick **"Tax refund"** when recording a dividend
+and enter only the **refund amount** (the tax refunded on the statement, in the original currency), the fee (if any) and the **date received**; no per-share amount or shares.
+
+- The money goes to cash (received = refund − fee) and counts in the stock's dividends received and total return
+- Withheld-tax totals in the tax summary and dividend tax in "Fees and taxes" are reduced by the refund; dividend income is unchanged
+- The year follows the date received; note which year's dividends it belongs to in the note. The dividend records mark it "Tax refund" and show the tax as negative
 
 **Composition of the dividend** (ordinary dividends of Taiwan stocks and ETFs): a cash dividend is not necessarily all dividend income. Following the dividend notice or withholding certificate, you can enter per share
 **of which interest income** (for example the interest of a bond ETF) and **of which tax-free** (an ETF's equalization reserve, or cash a company pays out of the share premium in capital surplus).
@@ -68,6 +75,13 @@ Enter in the "Stock dividend" field, per share in dollars. Taiwan stocks have a 
 
 Stock dividends are **added to your inventory at zero cost**, so the share count rises and the average cost falls while the total cost stays the same.
 Those shares can be sold later too.
+
+If part of the stock dividend is under 1 share, fill in what the company did in the two fields below the stock dividend
+(you can also add them later with ✎ in the dividend records):
+
+- **Cash in lieu**: the company pays the fraction out in cash (usually at NT$10 par per share); it is counted in the amount received
+- **Amount paid in**: the company lets small holders pay the difference for a whole share (for example NT$10 for 1 share in Wiwynn's 2026
+  stock dividend); it is booked as a cash outflow and becomes the cost of those shares (no longer zero)
 
 ---
 

@@ -12,8 +12,8 @@ Borrow from the broker with your holdings as collateral, and use the money for o
 - The loan (principal + accrued interest counted by days) is a liability: it is deducted from "Liabilities" on the summary cards, "Securities-backed loans" in the account overview and the asset trend
 - The collateral stocks still count as assets (valued at market) and Positions marks "Pledged 1,000"; **while pledged they cannot be sold, lent out or moved out**
 - Each loan's **maintenance ratio** = collateral value ÷ (principal + accrued interest); below the securities account's reminder line (default 130%) it warns you,
-  and "Margin & short sales" in "Holdings → Overview" lists it too. For reference only; follow the broker's notices
+  and "Margin & short sales" on the "Dashboard" lists it too. For reference only; follow the broker's notices
 
 ---
 
-← [Regular investing and dividend reinvestment](Regular-investing-and-dividend-reinvestment) ｜ [Contents](Home-English) ｜ [Investment journal](Investment-journal) →
+← [Regular investing and dividend reinvestment](Regular-investing-and-dividend-reinvestment) ｜ [Contents](Home-English) ｜ [Watchlist](Watchlist) →

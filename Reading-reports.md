@@ -1,6 +1,6 @@
 **On this page**
 
-1. [Holdings: Overview, Positions, Allocation](#holdings-overview-positions-allocation)
+1. [Dashboard, Holdings: Positions, Analysis: Allocation](#dashboard-holdings-positions-analysis-allocation)
 2. [Look back](#look-back)
 3. [Stock detail](#stock-detail)
 4. [Trades](#trades)
@@ -12,10 +12,11 @@
 10. [Calculator](#calculator)
 11. [Funds](#funds)
 12. [Bonds](#bonds)
-13. [Investment scope (Taiwan only or US only)](#investment-scope-taiwan-only-or-us-only)
-14. [Currency exchange calculator](#currency-exchange-calculator)
-15. [Backtest](#backtest)
-16. [Tax summary](#tax-summary)
+13. [Warrants](#warrants)
+14. [Investment scope (Taiwan only or US only)](#investment-scope-taiwan-only-or-us-only)
+15. [Currency exchange calculator](#currency-exchange-calculator)
+16. [Backtest](#backtest)
+17. [Tax summary](#tax-summary)
 
 
 The row at the top holds the **main areas**; choose one and the actual pages appear underneath:
@@ -24,12 +25,14 @@ The row at the top holds the **main areas**; choose one and the actual pages app
 
 | Area | What is under it |
 | --- | --- |
-| **Holdings** | Overview, Positions, Allocation, Stock detail, Look back |
+| **Dashboard** | The home page you see first (a single page, no tabs underneath) |
+| **Holdings** | Positions, Stock detail, Look back |
+| **Market** | Market (watchlist), Technical analysis, Exchange rates, Calculator, Backtest |
 | **Records** | Trades, Dividend records, Regular investing, Cash ledger, Lending, Pledge loans, Futures & options, IPO subscriptions, Employee grants, Investment journal |
-| **Analysis** | Statistics by year, Returns, Tax summary, Technical analysis, Exchange rates, Calculator, Backtest |
+| **Analysis** | Allocation, Statistics by year, Returns, Tax summary |
 | **Manage** | Instruments, Accounts, Import / Export, Data check, Account, Settings |
 
-To find something, first think "is this holdings, records, analysis or management", then pick from that group;
+To find something, first think "is this what I hold now, the market outside, records to enter, my own past analysis, or management", then pick from that group;
 that is much quicker than twenty-odd tabs in one row. The order inside a group can be changed in Settings (see "Settings → Tab order").
 
 **Before sharing your screen or a screenshot, click the eye at the top right to hide amounts**: amounts and share counts become `****` while percentages such as returns and weights still show; click again to restore, and it is remembered when you reopen.
@@ -42,9 +45,24 @@ The **left edge of the list can be dragged to change its width** (double-click r
 
 **Tabs you do not use can be hidden** (the eye beside each tab in "Settings → Tab order"). Hiding deletes no data; it just keeps the tab out of the navigation bar. When you need it, click **"More" at the far right** of the group row, which lists all hidden tabs, click one to go there, and the eye beside it restores it. A hidden tab you are viewing temporarily appears in the sub-tab row (with a dashed frame). When all of a group's tabs are hidden, that group's button is also hidden, and you again go in from "More".
 
-## Holdings: Overview, Positions, Allocation
+## Dashboard, Holdings: Positions, Analysis: Allocation
 
-"Holdings" has five pages: **Overview** (the home page), **Positions**, **Allocation**, **Stock detail** and **Look back**.
+"Holdings" has four pages: **Dashboard** (the home page), **Positions**, **Stock detail** and **Look back**. **Allocation** is under "Analysis" and is also covered in this section.
+
+The **Dashboard** puts what you look at most on one page, section by section. **"Customize dashboard"** at the top right turns sections off, moves them up or down with the arrows, and "Reset to default" brings back the original layout (remembered per login). On a wide screen "Today's movers" sits beside "Market overview", and "Recent activity" beside "AI digest"; on a narrow screen each takes a full row. Sections with nothing to show (for example margin and short when you have none) are hidden.
+
+| Section | What it shows |
+| --- | --- |
+| Summary cards | See the table below |
+| Recent P&L | A 3-month sparkline of total assets, the P&L over the last week (5 trading days) and month (20 trading days), and bars for each of the last 20 days (hover for the amount). Each day's P&L = that day's total return minus the previous day's; deposits and withdrawals do not count |
+| Asset trend | See below |
+| Today's movers | The 5 holdings up the most and the 5 down the most today (against the previous close) with today's P&L; click a code to open the stock detail |
+| Market overview | The latest close of the TAIEX and TPEx index and the number of stocks up, unchanged and down (TWSE and TPEx open data, common stocks only; the same data as "Market pulse" on the Market page) |
+| Upcoming ex-dividend | See the dividends chapter; hidden when nothing is coming up |
+| Holdings split | The same holdings pie as on Allocation |
+| Recent activity | The latest trades and dividends in date order, with links to all trades and all dividends |
+| AI digest | The latest result of each AI task (set up on the Market page); long ones can be expanded. AI-written content is for reference only and is not investment advice |
+| Margin and short, Account overview | See below |
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-overview-equity.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-overview-equity.png" alt="Asset trend" width="640"></a><br><sub>Asset trend（click the image to enlarge）</sub>
 
@@ -52,7 +70,7 @@ The **left edge of the list can be dragged to change its width** (double-click r
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-allocation.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-allocation.png" alt="Allocation" width="640"></a><br><sub>Allocation（click the image to enlarge）</sub>
 
-At the top of the **Overview** are the **summary cards**, four in a row:
+At the top of the **Dashboard** are the **summary cards**, four in a row:
 
 | Card | Meaning |
 | --- | --- |
@@ -71,11 +89,11 @@ At the top of the **Overview** are the **summary cards**, four in a row:
 
 Switches on the cards are remembered. Moving the mouse over a card shows an explanation.
 
-Under the summary cards is the **"Account overview"**, grouped like a broker app's account overview: listed / OTC / emerging, on loan, trust holdings, overseas securities, TWD cash, foreign-currency cash, funds, bonds and futures,
+At the bottom of the dashboard is the **"Account overview"**, grouped like a broker app's account overview: listed / OTC / emerging, on loan, trust holdings, overseas securities, TWD cash, foreign-currency cash, funds, bonds and futures,
 each with its present value (TWD) and weight, with a donut chart beside it; short collateral counts as an asset too. Below that are the liabilities (shares owed on borrowed-share or short sales, margin loans, pledge loans), the asset subtotal, the borrowing subtotal and **Net worth** (the same as the summary card's total assets).
 Futures is the total equity of the futures margin accounts (account balance + value of open positions), and the money in those accounts no longer counts in TWD cash.
 
-Under the cards is the **"Asset trend"**: the daily changes of total assets, market value of holdings, principal and total return, on the same basis as the cards; the top right switches between 3 months / 1 year / 3 years / all.
+The **"Asset trend"** shows the daily changes of total assets, market value of holdings, principal and total return, on the same basis as the cards; the top right switches between 3 months / 1 year / 3 years / all.
 Switching to **"TWR"** (time-weighted return) draws returns instead: deposits and withdrawals are cut out so only the investing itself shows, counted from the leftmost day on screen, with a year-or-longer period also labelled annualized.
 Look at TWR when comparing with the market or with other people; total return shows how much money you made and is affected by when and how much money you put in, so the two numbers differing is normal.
 Switching to **"P&L"** draws the **cumulative profit trend**: total return split into **Realised (incl. income)** and **Unrealized** lines, plus total return itself.
@@ -87,6 +105,7 @@ Market value of holdings uses each day's closing price (US stocks use that day's
 
 - **Current holdings** — what you still hold. At the top are **sector chips** and **tag chips**; click one to see only that sector's (or tag's) holdings, and the two can be used together; tags are also listed under each instrument's name.
   There are three more columns: **Day change** (current price − previous close, and the percentage), **Today** (profit) and **Dividend yield** (last 12 months, current price; hover for yield on cost, estimated annual dividend and the annualized amount actually received)
+  **Pin to top**: click the ☆ left of the symbol and it turns solid; that holding then always stays at the top (when you sort by a column, pinned and unpinned rows are each sorted that way), and clicking again unpins it. Trades have the same star, and trades of pinned instruments come first (across pages too). Each account has its own pinned list, saved in this browser with the other preferences
 - **Closed positions** — held once and now all sold. The realized profit and the dividends received still count in your performance,
   so there is a section for them. An instrument that only had day trades is marked "Day only"
 
@@ -95,7 +114,7 @@ Clicking any row jumps to that stock's full history. **The form for adding trade
 **Allocation**: securities accounts compared, split by currency, the currency effect, **currency exposure** (at each month end how much of your assets are in TWD, USD and so on, stacked to 100%; with only TWD it is a single line), **asset class allocation**, **holdings allocation** (a pie chart that can switch between market value / shares / cost, the first 7 instruments each with a colour and the rest merged into "Other"), **concentration** (how much of the holdings' market value the largest one, the top 5 and the top 10 take; **effective holdings** = 1 ÷ the sum of squared weights, that is "how many equal-sized holdings this is equivalent to"; below it a cumulative weight line from largest to smallest, the dashed line being equal sizes), **holdings treemap** (each cell's area is market value and its colour the return, darker means a bigger move, ±20% and beyond equally dark; hover for the amount),
 and **by sector** (how much each sector takes by market value and how much it gained or lost).
 
-**Asset class allocation** (stock / bond ratio): total assets are split by class into individual stocks, ETFs, bond ETFs, funds, bonds, cash and futures, a donut chart plus a table (amount, number of holdings, weight).
+**Asset class allocation** (stock / bond ratio): total assets are split by class into individual stocks, ETFs, bond ETFs, funds, bonds, cash, futures and warrants, a donut chart plus a table (amount, number of holdings, weight).
 The class follows each instrument's asset class (chosen when creating it; for funds and bonds it follows the market), market value uses the current price and today's exchange rate; cash includes short collateral;
 futures = the futures margin accounts' balance + the value of open positions. Liabilities (margin, shorts) are not deducted, so the total is **total assets**, not net worth.
 A line below says how much of the stock position is ETF (ETFs and bond ETFs ÷ individual stocks + ETFs + bond ETFs), to see the proportion of ETFs to individual stocks. Holdings with no quote are not listed (the note below says which). It follows the securities account chosen at the top.
@@ -128,13 +147,13 @@ When a holding is lent out or sold short, an extra line under the share count ma
 
 - The numbers are the same as the "Asset trend" for that day; cost is **replayed to that day** by first-in-first-out, and later trades do not affect it
 - If that day is not a trading day (a weekend or holiday) the previous day's close is used, and the screen says so
-- It is only for viewing and changes no records; when a single securities account is chosen at the top right it looks only at that account
+- It is only for viewing and changes no records; when some securities accounts are ticked at the top right it looks only at those (several are combined)
 - The first time you open it the whole asset trend has to be worked out first, so it waits a moment (quick if the Returns page has already computed it); after that, changing the day computes only that day and comes out quickly
 
 ## Stock detail
 
 **You can switch instruments at the top**, and **clicking the symbol in the title** jumps to "Technical analysis" for it (funds and bonds have no daily candles and cannot be clicked). While you hold it, the first two cards are **today's**: the current price and today's change (amount, percentage), and this holding's **Today** profit and Today's rate (today's profit ÷ the market value at the previous close, on the same basis as "Today" in Positions).
-It looks at one stock's: cost, break-even, each trade,
+It looks at one stock's: cost, break-even (plus a **break-even incl. dividends** card once you have received cash dividends, see "Glossary"), each trade,
 inventory lots (which lot is not yet sold and its cost), dividend records, and at the bottom this stock's **investment journal** (see "Investment journal").
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-stock.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-stock.png" alt="Stock detail; click the symbol in the red box to open technical analysis" width="640"></a><br><sub>Stock detail; click the symbol in the red box to open technical analysis（click the image to enlarge）</sub>
@@ -206,6 +225,7 @@ Returns for the whole and for each stock, including **annualized return**.
 
 - **TWR** (time-weighted): not affected by when you deposit or withdraw, it shows how well you operated and can be compared with the market
 - **XIRR** (money-weighted, annualized): takes the timing of each deposit and withdrawal into account, showing how much your money really earned; for a very short period converting to a year exaggerates it, so treat it as a rough guide
+  (above 10000% it shows "> 10000%")
 
 The start is the total assets at the end of the day **before** the start date, and deposits and withdrawals on the start date itself count inside the period. The basis is the same as the asset trend and summary cards (total assets include cash and liabilities; borrowed money and transfers between accounts do not count as investment).
 
@@ -221,7 +241,7 @@ The donut on the left shows how much each gain item takes (drawn clockwise from 
 Choose the benchmark at the top: **0050** (default; when viewing in dollars the default is **VOO**), **006208**, **TAIEX total return index**, **SPY**, **VOO**; the range can switch between this year / 1 year / 3 years / 5 years / all, and the choice is remembered.
 The start, like the period return, is the close of the day before the start date; on days the market is closed the previous day's index is used; when the currency differs, each day's USD rate is used for conversion (viewed in TWD, VOO includes the exchange-rate movement).
 A row under the chart gives the period, my TWR, the market's and the **excess** (mine − market). 0050 and 006208 use Yahoo's adjusted closing prices and the TAIEX total return index uses FinMind; SPY and VOO, like individual US stocks, use Tiingo's adjusted closing prices if you have entered a Tiingo key (otherwise Yahoo).
-**In commercial mode neither Yahoo nor FinMind can be used** (SPY and VOO can be chosen only with a Tiingo key entered); benchmark buttons with no source turn grey, and where the chart would be it says "In commercial mode there is no data source licensed for commercial use".
+**In commercial mode neither Yahoo nor FinMind can be used**: 0050 and 006208 switch to a total return the app works out itself (TWSE daily prices plus the ex-dividend data saved each day, dividends reinvested), and the TAIEX and TPEx total return indices come from the TWSE and TPEx open data saved each day; both only cover the time since collection started. In normal mode 0050 and 006208 also fall back to the computed series when Yahoo is unavailable. SPY and VOO can be chosen only with a Tiingo key entered; benchmark buttons with no source turn grey, and where the chart would be it says "In commercial mode there is no data source licensed for commercial use".
 
 **Maximum drawdown**: how far each day's TWR is below its earlier best (**drawdown = TWR index ÷ earlier peak − 1**, an underwater chart where 0 is at the peak).
 It uses TWR rather than total assets: money deposited does not look like profit and money withdrawn does not look like loss. The four cards above: **Maximum drawdown** (and the current drawdown), **Peak** and the trough day,
@@ -236,7 +256,7 @@ Holdings with no quote have no unrealized figure and are left out (a note below 
 
 ## Technical analysis
 
-Under "Analysis → Technical analysis", choose the instrument at the top. Any instrument can be viewed, with no need for trade records.
+Under "Market → Technical analysis", choose the instrument at the top. Any instrument can be viewed, with no need for trade records.
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-chart-compare.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-chart-compare.png" alt="Comparing two" width="640"></a><br><sub>Comparing two（click the image to enlarge）</sub>
 
@@ -257,14 +277,14 @@ Under "Analysis → Technical analysis", choose the instrument at the top. Any i
 
 **Sub-charts (several can be open at once)**
 
-Each dropdown at the top right is a sub-chart; click "**+ Sub-chart**" to open another, up to 4, and ✕ removes one. Each sub-chart can show:
+Each indicator name at the top right is a sub-chart, and ✕ removes one. Click "**+ Indicators**" to open the picker (centred on top of everything, so it is fully visible however small the chart is): search at the top (name, abbreviation or description), groups on the left (all, favourites, main chart overlays, technical, fundamentals, chips, ETF), a one-line description for each, and a star to add it to favourites. Clicking a sub-chart indicator opens another sub-chart (up to 4; when full the oldest is replaced); clicking a sub-chart's name opens the same picker to replace that one; overlays (Bollinger bands) turn on and off with a click. Esc or clicking outside closes it. Each sub-chart can show:
 
 | Group | Choices |
 | --- | --- |
 | Technical indicators | KD, MACD, RSI, bias (against the 20- and 60-day averages), Williams %R, OBV |
 | Fundamentals | P/E, dividend yield, price-to-book (the dashed line is the median of the whole history). Taiwan stocks have daily data; for US stocks first enter an SEC contact email under "Settings → Data sources" |
 | Chip data (Taiwan stocks) | Net buying and selling of the three institutional investors (red and green bars are the total, with foreign investors, investment trusts and dealers listed below), margin balance, short balance, in lots |
-| ETF | Premium / discount (market price against the stock exchange's estimated NAV). The exchange publishes only the current one, and the trend is what this computer saved each day you opened it |
+| ETF | Premium / discount (market price against the stock exchange's estimated NAV). The exchange publishes only the current one, and the trend is what this computer saved each day you opened it. For ETFs you hold, the **official NAV** published by the fund company (SITCA open data) is saved each day too; hovering a day that has it also shows the official NAV and the premium against it (the price is the one fetched that day, the close only if fetched after the close). Older NAV history exists only on each fund company's website and is not fetched automatically: download it there (CSV or Excel with "date" and "NAV" columns) and use "Import NAV history" when editing the ETF under "Manage → Securities"; days already stored are not overwritten (funds work the same way) |
 
 After-hours data (institutional investors, margin and short) is published in the evening; when today's is not out yet, the legend shows the latest day's numbers with the date.
 
@@ -311,6 +331,15 @@ The paragraph and the bullet points use the interface language (Settings → lan
 
 **Data and offline use**
 
+- **Drawing tools** (the column left of the chart): horizontal line (H), vertical line (V), trend line (T), ray (R), parallel channel (P), box (B), Fibonacci retracement (F), text note (N) and measure (M).
+  Pick a tool and click once on the main chart (horizontal or vertical line, text), twice (start and end), or three times for a parallel channel (the first two draw a line, the third sets the width); a hint at the top says which click you are on.
+  Measure shows the price change, % change, bars and days between two points and is not kept. Esc cancels and goes back to the cursor
+  - **Select and edit**: with the cursor, click a drawing to select it, Shift to add more; drag a drawing to move it, or drag its end points (the point on the channel's second line sets the width);
+    the small toolbar above changes the colour, locks it (locked drawings cannot move or be deleted), edits the text of a note (or double-click), and deletes (or press Delete). Click elsewhere on the chart to deselect
+  - **Object list** (the list icon): the top row is the top layer; rename, show or hide, lock, delete, bring forward or send backward; click a row to select it (Shift for more)
+  - **Undo and redo** (Ctrl+Z, Ctrl+Y, or the arrows in the toolbar): per stock and only while the page is open; when another window changes the same stock's drawings, this history is cleared so it cannot overwrite the newer version
+  - With the **magnet** on, the pointer snaps to a bar's open, high, low or close when close to it. The eye hides all drawings for now, and the bin deletes this stock's drawings (locked ones stay)
+  - Drawings are remembered per stock (in your account's settings) and are there next time; **two windows on the same computer stay in sync**; they are not shown in compare mode (the price axis is % change)
 - The range, sub-charts, adjusted and Bollinger settings are remembered, and next time it looks as you left it.
 - For Taiwan stocks the daily candles follow the stock exchange and TPEx data (each day's closing quotes, with missing months filled in from the exchange websites), and days the exchange lacks and earlier history come from Yahoo Finance; below the price chart it marks which period each source supplied. Daily candles of foreign stocks come from Yahoo Finance (US stocks switch to Tiingo once you enter your own Tiingo key, and the source is marked below the chart the same way). Fundamentals, chip data and monthly revenue come from FinMind (which compiles stock exchange and TPEx data)
   and the open data of the stock exchange and TPEx; large holders come from TDCC. Which source each item used can be seen under "Settings → Data sources".
@@ -322,15 +351,19 @@ The paragraph and the bullet points use the interface language (Settings → lan
 All dividends and stock dividends, and the **dividend calendar** (at the bottom of the "Instruments" page) —
 twelve months of the year, showing which instruments pay in each month, with this month highlighted.
 
+**Upcoming ex-dividend**: Taiwan holdings going ex-dividend or ex-rights in the next 30 days are listed on "Dashboard" and above the dividend calendar, with the ex-date, the **last buy date** (the business day before the ex-date — you get the dividend only if you still hold at that day's close), cash and stock dividend per share, and the estimated amount and shares based on what you hold now. The data comes from the TWSE and TPEx ex-rights/ex-dividend forecast (fetched once a day while the program is open); actual amounts follow the company announcement, and you record the dividend from Corporate action reminders once it is paid, as usual. Nothing is shown when nothing is coming up.
+
+Below it, **Declared, not yet ex-dividend** lists dividends in the TWSE listed-company dividend distribution data that the board or shareholders have passed but that are not yet in the forecast (and not recorded), with the period, board date, status, cash and stock dividend per share and the estimate from your current holdings — usually months before the forecast. Listed companies only (no ETFs or TPEx stocks), passed within the last 270 days; for quarterly payers each ex-dividend clears the earliest one. Stock details also show **Declared dividends** above the dividends, with the latest distributions of that stock. This data is also fetched once a day while the program is open and starts from the day collection began.
+
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-dividend-list.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-dividend-list.png" alt="Dividend records" width="640"></a><br><sub>Dividend records（click the image to enlarge）</sub>
 
 ## Exchange rates
 
-"Analysis → Exchange rates". The row at the top ticks the currencies you want to see (15 of them, including US dollar, yen, Hong Kong dollar, euro and yuan), one card per currency:
+"Market → Exchange rates". The row at the top ticks the currencies you want to see (15 of them, including US dollar, yen, Hong Kong dollar, euro and yuan), one card per currency:
 **how many TWD 1 unit of foreign currency equals**, how much it moved from the previous day, the data date and the source. The top right can switch to "**1 TWD = ? foreign**", and the cards and changes turn the other way round.
 Click a card and the trend of that currency is drawn below (3 months, 1 year, 3 years, all). The two dropdowns beside the trend chart's title can switch to **any two currencies** (for example 1 USD = how many yen), with the button between them swapping them; between two foreign currencies the rate is worked out from each one's rate against TWD (a cross rate), which can differ a little from a price a bank quotes directly.
 
-<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-fx.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-fx.png" alt="Analysis → Exchange rates" width="640"></a><br><sub>Analysis → Exchange rates（click the image to enlarge）</sub>
+<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-fx.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-fx.png" alt="Market → Exchange rates" width="640"></a><br><sub>Market → Exchange rates（click the image to enlarge）</sub>
 
 The ticked currencies are kept in this computer's browser settings. This page is **for viewing only** and does not affect the books; a cash account can be opened in any of these foreign currencies, while for stocks only US stocks are in dollars for now.
 Exchange rates are each day's closing reference prices, not a bank's buying and selling prices. In commercial mode the trend uses official data: the US dollar uses the central bank's rate, yuan, euro, yen, pound, Australian dollar, Hong Kong dollar, South African rand and New Zealand dollar use TAIFEX's daily foreign-currency reference rates (only the last month, accumulating on this computer daily afterwards), and other currencies and earlier history are converted to TWD with the European Central Bank's reference rates (from 2008). The "today's rate" used for valuation takes the latest of ExchangeRate-API and the official data; for hourly updates, enter your own Open Exchange Rates app_id under "Settings → Data sources" (the free plan is for personal use only).
@@ -340,9 +373,20 @@ Exchange rates are each day's closing reference prices, not a bank's buying and 
 **Nothing is recorded**; it is purely a calculation for you. Enter the shares, the buy price and the sell price, and
 it immediately works out the fees, transaction tax, break-even and net profit.
 
-<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-simulator.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-simulator.png" alt="Analysis → Calculator" width="640"></a><br><sub>Analysis → Calculator（click the image to enlarge）</sub>
+<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-simulator.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-simulator.png" alt="Market → Calculator" width="640"></a><br><sub>Market → Calculator（click the image to enlarge）</sub>
 
 Good for judging "is this trade worth it" before you place the order.
+
+### More calculators
+
+Below the calculator, "More calculators" has five more. **Nothing is recorded** here either, and results update as you type:
+
+- **Average down**: pick a holding to fill in its shares, total cost (fees included) and current price, then enter the shares and price to add. You get the average cost, break-even price and shares after adding, and the weight in the whole portfolio's market value. You can also skip the holding and type the numbers in
+- **Target & stop**: enter the entry price, shares and a target (a % of cost or an amount; negative is the loss you accept at a stop) to see where to sell and the net result after fees and transaction tax. Add a stop price and "most you will lose" to see the most shares you can buy (whole lots too for Taiwan stocks)
+- **Dividend tax**: enter the amount per payment and the payments a year, or press "Use this year's dividends" to take the Taiwan dividends from the tax report. Pick your marginal rate to compare taxing with income (8.5% credit, capped at NT$80,000 per household) against taxing separately (28%), plus the NHI supplementary premium (2.11% on single payments of NT$20,000 or more). Taxing with income uses the marginal rate, so very large dividends that cross a bracket will differ
+- **Regular investing**: monthly amount, starting amount, yearly return and years give the final value, the amount put in, the return and a year-by-year table (invested at each month end, compounded monthly); a target amount works out the monthly amount needed
+- **Retirement**: current age, retirement age, life expectancy, money saved so far, monthly saving and the returns before and after retiring give what you will have at retirement and how much you can draw each month (lasting exactly to your life expectancy), with a chart of assets by age. Enter monthly spending in retirement to see whether it is enough, at what age it runs out if not, and how much to save each month to make it last; with inflation every amount is in today's money. It is a fixed-return estimate with no tax or trading costs
+- **US stocks via broker**: shares, buy and sell prices (US$), separate buy and sell exchange rates, the broker fee rate and minimum, dividends per share while held and the withholding rate (30% by default) give the NT$ cost, amount back and gain or loss (split into price and FX), and the fees, SEC fee and withholding in total
 
 ## Funds
 
@@ -380,6 +424,30 @@ First go to **"Settings → Trading and reports → Investment scope"** and tick
 - **Price**: enter the latest quote in the instrument data; if you do not, it amortizes from cost to 100 at maturity. Positions lists **yield to maturity** (at the current price and at average cost). Taiwan convertible bonds have no quote that can be fetched automatically, so Positions also lists the **conversion value** (100 × the underlying stock's current price ÷ conversion price) as a reference
 - **Tax summary**: an extra "Interest" block (coupons less accrued interest). TWD bonds are domestic interest income; the interest of foreign-currency bonds counts toward overseas income (alternative minimum tax)
 
+## Warrants
+
+For Taiwan call and put warrants (including bull/bear certificates), choose **Taiwan stock** as the market and **"Warrant" as the type** when adding the instrument (when the code looks like a warrant, the form asks whether to record it as one):
+
+- **Instrument data**: underlying stock symbol, call or put, exercise ratio (shares of the underlying per unit, e.g. 0.05), strike price, **expiry date**, and settlement (cash or physical delivery).
+  After entering the code, press **Fill from code** to fill call/put, underlying, the latest strike and exercise ratio and the expiry (exercise end date) from the TWSE and TPEx warrant basics; the last trading day is shown too. Only warrants listed now can be found, settlement is filled only when it is certainly cash, and you should check before saving
+- **Buying and selling**: recorded like stocks, first-in-first-out within the same securities account. Fees are the same as stocks (broker discount applies, minimum NT$20 for a board lot), the sale carries **0.1% securities transaction tax**, and **day trades are not halved**.
+  No margin, short sale or securities lending. Positions, returns, realised profit and the tax summary treat them like stocks (gains on warrants are securities transaction income, currently not taxed, the same as stocks)
+- **Price**: used when the quote source has one (the same as stocks); otherwise enter a reference price in the instrument data. Quotes are no longer fetched after the **last trading day** (2 trading days before expiry)
+- **Expiry settlement**: in the "Mergers, spin-offs, tender offers, warrant expiry" area below "Instruments", choose **Warrant expiry**, pick the warrant and enter the **underlying settlement price**
+  (the average trade price in the last 60 minutes before the close on expiry day, 30 minutes for index warrants; the app cannot fetch it, so take it from the broker notice or the issuer announcement).
+  The **exercise value per unit** is worked out from the strike and exercise ratio: call = (settlement price − strike) × ratio, put = (strike − settlement price) × ratio, never below 0.
+  Without a settlement price you can enter the **settlement amount per unit** directly; both blank means 0 (expired out of the money).
+  Leave the date empty to use the expiry date in the instrument data; each securities account still holding it gets one sale, and 0 turns the whole cost into a realised loss.
+  Costs follow the issuer formula; change them if the notice differs:
+  - **Transaction tax**: cash settlement = settlement amount × 0.1%; none for physical delivery (the "Transaction tax" menu can force it on or off)
+  - **Fee**: when blank, cash settlement uses the **settlement amount** × 0.1425% (the TWSE rule: based on the difference between the underlying settlement price and the strike, so it never exceeds what you get back); physical delivery uses the **strike** × units × exercise ratio × 0.1425% (0 if the warrant has no strike or ratio, and the form asks you to fill them in). No broker discount; you can change it to match the broker’s notice. A fee you type is the **total**: when several brokerage accounts hold the warrant it is split by units (the remainder goes to the last account)
+  - **Paid on**: blank means the 2nd business day after expiry (when the issuer pays; the cash ledger records it on that day), and you can change it to match the broker’s notice; the gain or loss still counts on the expiry date
+  - **Out of the money** (0 per unit): no fee, no tax
+
+  For a physically delivered warrant, record the stock you receive as a separate purchase
+- **Terms adjustment reminder**: after the underlying goes ex-dividend the issuer adjusts the strike and exercise ratio. While the program is open it saves the official data for warrants held and not yet expired once a day; when it differs from what you entered, Data health lists it under "Warrant strike, ratio or expiry differs from the official data". Edit the warrant, press Fill from code and save so expiry settlement uses the latest terms
+- **Expiry reminder**: from the expiry date on, warrants still held are listed in Data health under "Expired warrants still held", and disappear once the expiry settlement is recorded
+
 ## Investment scope (Taiwan only or US only)
 
 When you create an account you can tick the markets you operate in (Taiwan, US, both ticked by default), and change it later under **"Settings → Trading and reports → Investment scope"**.
@@ -400,9 +468,9 @@ either amount can be entered, and whichever you change the other is worked out f
 
 ## Backtest
 
-"Analysis → Backtest": what would have happened if you had bought this way back then. **It only calculates and records nothing**.
+"Market → Backtest": what would have happened if you had bought this way back then. **It only calculates and records nothing**.
 
-<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-backtest.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-backtest.png" alt="Analysis → Backtest" width="640"></a><br><sub>Analysis → Backtest（click the image to enlarge）</sub>
+<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-backtest.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-backtest.png" alt="Market → Backtest" width="640"></a><br><sub>Market → Backtest（click the image to enlarge）</sub>
 
 1. Choose the instrument (Taiwan or US stock; add what you want to backtest under "Instruments" first), and the start and end dates
 2. Choose how to invest: a fixed day of the month (several allowed, for example 6, 16, 26), weekly, every two weeks, every trading day, a single lump sum (at the start), or specific dates.

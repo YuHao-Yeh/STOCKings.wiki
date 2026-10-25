@@ -1,6 +1,6 @@
 A ledger that **runs only on your own computer**. You enter each trade by hand, and it works out:
 
-<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-overview.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-overview.png" alt="Holdings → Overview" width="640"></a><br><sub>Holdings → Overview（click the image to enlarge）</sub>
+<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-overview.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-overview.png" alt="Dashboard" width="640"></a><br><sub>Dashboard（click the image to enlarge）</sub>
 
 - Cost, profit and return for each stock
 - Brokerage fees and securities transaction tax (following the actual Taiwan rules, including odd lots)

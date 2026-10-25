@@ -9,6 +9,7 @@ the first time an account signs in on this computer it starts from the defaults 
 | Appearance | Light / dark / follow the system |
 | Accent colour | 15 preset colours (blue, teal, purple, graphite, indigo, sky, green, olive, yellow, beige, orange, coral, rose, mauve, coffee), or click "Custom" to pick any colour. A custom colour can be kept with "Save this colour" (up to 8, per account), and one click switches back; saved colours can be named with the pencil icon (for example "My gold") and fine-tuned with the colour picker |
 | Font size | Small / medium / large, scaling all text together, chart text included |
+| Font | Default (system) / Sans-serif / Rounded / Serif. Only fonts already installed on this computer are used, nothing is downloaded; **Rounded needs a rounded font on the system** (macOS has Yuanti TC; Windows usually does not and shows Microsoft JhengHei UI instead), and Serif on Windows is PMingLiU |
 | Corporate actions | Cash dividends, stock dividends, splits, capital reductions and dividends owed on short each choose No reminder / Ask me to confirm / Enter automatically (capital reductions and dividends owed on short offer only No reminder and Ask me to confirm), see "Filling in automatically" |
 | Background tint | Follow the accent colour (default; background and cards carry a little of the accent colour) / neutral (white, grey) |
 | Up/down colours | Red up, green down (the Taiwan convention) / green up, red down (the Western convention) |

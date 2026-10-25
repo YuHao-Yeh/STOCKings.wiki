@@ -5,13 +5,17 @@
 3. [Closing](#closing)
 4. [Two-step verification](#two-step-verification)
 5. [Passkey (sign in without a password)](#passkey-sign-in-without-a-password)
-6. [Database encryption and the recovery key](#database-encryption-and-the-recovery-key)
-7. [Opening it again later](#opening-it-again-later)
+6. [Sign in with Google](#sign-in-with-google)
+7. [Database encryption and the recovery key](#database-encryption-and-the-recovery-key)
+8. [Opening it again later](#opening-it-again-later)
 
 
 ## Downloading and installing
 
-Pick one edition. **Where your data lives** matters: backups and moving to a new computer both need it (the database is the file `stock.db`).
+Pick one edition. **Where your data lives** matters: backups and moving to a new computer both need it (the database is the file `stock.db`). Once installed, **"Manage → Settings → Data location"** shows the path, and "Open folder" opens it.
+
+**Moving to another folder** (installed version, the computer's owner): in the same place click "Move to another folder…", choose a destination (a STOCKings folder is created inside it) and click "Move on next start". The database is in use while the app runs, so the move happens **when you close STOCKings and open it again**: the data is copied, checked byte for byte, and only then used from the new place; the old data goes into a "搬移前的資料-date" (before the move) folder as a backup you can delete once everything works. You can "Cancel move" before that. Synced cloud folders (OneDrive, Dropbox, iCloud and so on), the program folder and folders inside the current one are refused, and so is a destination without enough space. If the move fails the original location stays in use and the reason is shown here; if the data is on an external drive that is not connected, the default folder (with only the backup from before the move) is used and flagged until you connect it and reopen the app. Uninstalling with "delete the data too" deletes the moved data as well. The portable version and folders set with `STOCKINGS_DATA_DIR` cannot be moved here; move the folder yourself.
+Data and program are kept apart: **if you keep the data when uninstalling and install again later, it carries on with the same data** (the earlier accounts and the owner are still there; the installer warns when it finds old data). To start over, choose to delete the data too when uninstalling. Don’t move the data into a synced folder such as OneDrive (the database can get corrupted, and your ledger would be uploaded to the cloud).
 
 | System | Edition | How to start | Where your data lives |
 | --- | --- | --- | --- |
@@ -42,7 +46,10 @@ The desktop editions open a window, and closing the window ends the program. To 
 
 ## Signing in
 
+After you sign in, if the **Terms of Service or Privacy Policy has been updated**, a window first asks you to read and tick agreement (only the documents that changed); creating your first account works the same way. Choosing "Decline" only signs you out and **your data is not deleted**. Each document has its own version, which is not the app version.
+
 The first start asks you to create the first account; that account is the **owner** of this computer (see "Account and cash → Switching accounts").
+If it opens on the sign-in page instead of creating an account, this computer already has data (for example, you kept the data when uninstalling): sign in with an earlier account, or use "No account yet? Create one" to add another (a new account is not the owner).
 
 <img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-register.png" alt="First launch: create an account. The account exists only on this computer"><br><sub>First launch: create an account. The account exists only on this computer</sub>
 
@@ -123,6 +130,23 @@ A **passkey** signs you in with Windows Hello (face, fingerprint, PIN), your pho
 - A passkey lives in the device or password manager, so when you change computers or reinstall it goes with them, not with STOCKings' data; **keep your password as a backup**
 - **If you delete the passkey from your device**: that one stops working and you just sign in with the password (the password always works); STOCKings' list still shows it, so delete it under "Passkey"
 - Delete passkeys you no longer use in the same place; the one on the device must be deleted separately in the operating system or the password manager
+
+## Sign in with Google
+
+On the sign-in page, click **"Sign in with Google"**. If you use STOCKings in a browser, the same tab goes to Google and, after you sign in and consent, comes straight back to STOCKings and carries on — no extra tab.
+In the desktop app, Google's security rules don't allow signing in inside the app window, so Google opens in your browser; after you sign in and consent, the STOCKings window comes back to the front and carries on by itself (you can close that browser tab). Google always asks you to pick the account first (no need to consent again if you did before), so you confirm it is the account you mean to sign in with.
+Your account and data still live only on this computer; Google only confirms that you own that Google account.
+
+- **First time** (no account for that Google account on this computer yet): the account is created and signed in right away, with Google's name and email and a starting cash of 0 (deposit later in the cash ledger).
+  It has no local password yet; a notice at the top keeps reminding you until you go to **"Manage → Account → Password"** and click **"Set password"** (no current password needed).
+  After that you can also sign in with your email and this password; without internet Google sign-in doesn't work, so you need it then, and wherever STOCKings asks you to confirm it's you (such as deleting the account)
+- **You already have an account**: sign in with your password, go to **"Manage → Account → Google sign-in"** and click **"Link Google account"**.
+  A matching email is never linked automatically (so nobody else can use a Google account with the same email to get into yours)
+- Accounts with two-step verification still enter the code after signing in with Google
+- **Actions that ask you to confirm it's you — deleting the account, clearing your data, uninstalling, transferring ownership — always need the local password**; your Google password can't be used instead (STOCKings never receives it or asks for it; you only type it on Google's own page). An account created with Google that has no local password yet must set one under **"Manage → Account → Password"** first
+- Google's consent screen asks for only two things: **name and profile picture**, and **email address**; cloud backup is still connected separately in Manage > Settings
+- One Google account can be linked to only one account on this computer; to stop, click **"Unlink"** in the same place (password, passkeys and cloud backup are not affected)
+- During testing only Google accounts the developer added to the "test users" list can sign in
 
 ## Database encryption and the recovery key
 

@@ -18,8 +18,10 @@ These terms appear often on screen and are worth two minutes.
 | --- | --- |
 | **Average cost** | Total purchase amount (fees included) ÷ total shares |
 | **Cost per share after dividends** | The above **less the cash dividends already received** |
+| **Adjusted cost net of lending** | Cost per share after dividends **also less the income from lending the shares** (stock detail: switch the "Average cost" card to "Net of lending"; the switch appears only with lending income) |
 
-Dividends received in effect lower your holding cost, and this figure reflects that.
+Dividends received in effect lower your holding cost, and this figure reflects that. Lending income does too, but brokers' statements do not deduct it from cost,
+so "Adjusted cost net of lending" is just an extra figure for reference: average cost and realized P&L stay the same.
 
 ## Break-even
 
@@ -27,6 +29,10 @@ Dividends received in effect lower your holding cost, and this figure reflects t
 
 It is slightly above average cost, because selling also costs money. The number on screen changes colour with the current price:
 a current price above break-even is a gain (red), below is a loss (green).
+
+**Break-even incl. dividends** (Stock detail, shown only once you have received cash dividends): treat the cash dividends received as cost already recovered,
+and it is the price at which selling (total cost − cash dividends received) gets your money back after fees and transaction tax. The dividends deducted are the same as for "cost per share after dividends",
+and fees and tax are worked out as for break-even, so it is lower than break-even. When the dividends received already exceed the cost it shows 0 (any price gets your money back).
 
 ## Unrealized P&L vs net unrealized
 
@@ -77,6 +83,7 @@ When you build a position in stages, annualized return reflects real performance
 | Minimum fee (odd lots, under 1,000 shares) | **1** |
 | Transaction tax on sales (ordinary stocks) | 0.3% |
 | Transaction tax on sales (ETFs) | 0.1% |
+| Transaction tax on sales (TDRs, Taiwan depositary receipts, codes starting with 91 such as 9105, 910861) | 0.1% (no further day-trade halving) |
 
 Buying carries no transaction tax.
 

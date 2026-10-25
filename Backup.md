@@ -51,7 +51,7 @@ To have it **exactly as it was**, copy the file; to have something you **can rea
 
 1. Set the **backup password** (at least 8 characters) — needed when restoring, and **if you forget it the backup cannot be recovered**
 2. Click "Connect Google", and the default browser opens Google's page directly (if you do not see it, click "Didn't see it? Open again" beside it); sign in and consent (before Google's review is passed a notice says "This app isn't verified", and you choose "Continue");
-   back in STOCKings it shows connected automatically. STOCKings already has a built-in Google client, so **you do not need to create one in the Google Cloud Console**
+   the STOCKings window comes back to the front by itself and shows connected. STOCKings already has a built-in Google client, so **you do not need to create one in the Google Cloud Console**
 
 **Advanced: using your own Google client** (when a downloaded program has no built-in client, the screen asks for one directly and the steps are as here; when there is a built-in one this part is collapsed under "Advanced"):
 

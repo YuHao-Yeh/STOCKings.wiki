@@ -11,6 +11,7 @@ Go to the **"Instruments"** tab and fill in the form at the top:
 | Symbol | For Taiwan stocks enter the number, for example `2330` | ✅ |
 | Name | For example `TSMC` | ✅ |
 | Market | Taiwan stock / ETF / US stock. **This decides how fees and transaction tax are calculated** | ✅ |
+| Type | Taiwan stocks only: stock or warrant (see [Warrants](Reading-reports#warrants)). The form suggests it when the code looks like a warrant | |
 | Board | Choose "TSE" for listed, "OTC" for over-the-counter. If unsure leave "Auto" | |
 | Currency | Leave "Auto" (US stocks become USD automatically) | |
 | Sector | Used to filter and total on the Positions and Allocation pages, for example "Semiconductors" | |

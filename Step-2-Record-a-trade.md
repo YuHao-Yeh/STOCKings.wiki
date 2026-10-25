@@ -51,7 +51,7 @@ Account cash is debited or credited on the settlement date, so it is normal that
 Under the date in the Trades list there is a small line "Settlement 2026/10/07". When the settlement date on your statement is different (for example a typhoon holiday delays it),
 click the pencil in the Trades list and change the settlement date to the one on the statement; leaving it empty recalculates from the trade date.
 
-When the holidays of Taiwan cannot be fetched, only weekends are skipped for now; once the holidays are fetched (or a temporary typhoon holiday is announced) the settlement dates of those trades and the cash ledger times are corrected automatically, except those you changed according to a statement.
+When the holidays of Taiwan cannot be fetched, only weekends are skipped for now; Typhoon closures are never in the exchange's holiday list, so the program reads the exchange's news announcements ("closed for one day on …") every day and also keeps a list of past typhoon closures; once the holidays are fetched (or a new ad-hoc closure is announced) the settlement dates of those trades and the cash ledger times are corrected automatically, except those you changed according to a statement.
 
 ## Editing a trade
 
@@ -69,6 +69,14 @@ and the ratio (for a 1-into-4 split enter 1 and 4).
 The system automatically:
 
 - Converts holdings bought **before** the effective date into the new share count; the cost per share shrinks accordingly and the **total cost does not change**
+- Taiwan stocks: what is left under 1 share is counted on the account total, and the part the company pays out in cash is recorded
+  automatically as a "split fraction cash-out" sale (NT$10 par value per share; if the company announces another amount, such as a
+  designated buyer's price, enter it in "Cash per fractional share", which you can also change later in the split list).
+  That sale cannot be edited by hand; it is recalculated when you change the split
+- Overseas markets such as US stocks: leave "Cash per fractional share" blank to keep the fractional shares (most brokers support them);
+  if your broker paid them out in cash, enter the cash per share
+- If a short sale or borrowed-share short is still open at the split (Taiwan usually requires covering before a split), the part under
+  1 share is recorded as an automatic cover bought back in cash, and Data health reminds you that a cover may be missing
 - Does not convert again what you bought after the split
 - Uses the converted share count for later dividends
 - Converts the reference price you entered as well
@@ -89,6 +97,8 @@ The system uses the holdings and cost **before the market opens** on the effecti
 - **Spin-off**: choose the parent, the new company, how many shares per 1 share, and the **share of cost that moves to the new company** from the company's announcement.
   Each lot of the parent keeps the rest of the cost and the first-in-first-out order is unchanged; if the parent also reduced capital, record that separately under corporate-action reminders
 - **Tender offer**: enter the shares actually accepted and the offer price; it is recorded as one sale, with transaction tax as usual (for a pro-rata offer enter only the shares taken)
+
+The same area also has **Warrant expiry**; see [Warrants](Reading-reports#warrants).
 
 What is recorded is several trades on the same day (the note says "Merger:" or "Spin-off:"); they appear in the Trades list, and if you record one wrongly delete it and it is undone.
 Changing the note or date later on the trade that was exempt from transaction tax does not charge the tax back. Only cash-account shares are handled: margin purchases must first be repaid in cash or sold; for foreign currency record it yourself with sell and buy.
@@ -132,12 +142,14 @@ Switch the trade type to **"Short sale"** (Taiwan stocks):
 - **Short cover** (buy back): can only cover short-sale positions (borrowed-share positions need the borrowed-share cover). You pay the cover price, and the collateral for those shares (proceeds + margin, in proportion to shares) returns to the cash account;
   realized profit = net proceeds of the sale − cost of the buy-back
 - **Deliver shares**: choose "Deliver shares" in "Repay margin and short sales" at the bottom of the Trades list — repay the short sale with shares you hold, the short sale is closed and the collateral for those shares returns to cash,
-  and your holding drops by the shares handed over; realized profit = net proceeds of the short sale − cost of the cash shares handed over (first bought, first handed over)
+  and your holding drops by the shares handed over; realized profit = net proceeds of the short sale − cost of the cash shares handed over (first bought, first handed over).
+  The Trades list gets two automatic rows (shares handed over, and the cover; equal amounts, no cash moves) and the profit sits on the cover so reports count it;
+  they cannot be edited by hand and follow the repayment when you change it
 - "Short collateral" in the cash ledger records money moving between the cash account and the collateral
 
 ## Maintenance ratio and forced-cover reminders
 
-When you have margin or short positions, **"Margin & short sales"** appears in "Holdings → Overview":
+When you have margin or short positions, **"Margin & short sales"** appears on the "Dashboard":
 
 - Each securities account's **whole-account maintenance ratio** = (value of margin stocks + short collateral) ÷ (margin loans + value of shorted stocks).
   Below the reminder line (default 130%, change it with ✎ under "Accounts") it turns red with a warning: the broker may send a margin call

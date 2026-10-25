@@ -6,7 +6,7 @@ Taiwan Futures Exchange futures and options (TAIEX futures, mini, micro, TAIEX o
    Futures trades can only be recorded in this kind of account
 2. **Record a trade**: "Records → Futures & options", enter the trade date, the contract code (TX, MTX, TMF, TXO… choosing one fills in the value per point), future or call / put,
    the expiry month (`202611`; weekly contracts add W (Wednesday) or F (Friday) and the week, for example `202611W2`, `202610F2`), the strike for options, long or short, contracts, trade points and fee. Leave the exchange tax empty to estimate it from the rate
-   (futures 0.002%, options 0.1% of the premium, rounded per contract, minimum 1), and change it to match the statement
+   (stock and index futures 0.002%, gold futures 0.00025%, currency futures 0.0001%, crude oil futures 0.0005%; options 0.1% of the premium, and at expiry exercise the settlement price × the matching futures rate; rounded per contract, minimum 1), and change it to match the statement
 3. **Close**: a trade in the opposite direction on the same contract offsets the earliest position by **FIFO**. The form's **Open/close** follows the code on the trade report:
    "Auto" (default) offsets when there is an opposite position; "Open" does not offset, so one contract can hold long and short at once (options can have buyer and seller at once, and the broker's "open converted to close" handles such positions);
    "Close" must have enough opposite position or it is blocked (the broker would reject the order). The "Close" button on an open position fills in the opposite side, contracts and close code
@@ -22,7 +22,7 @@ Taiwan Futures Exchange futures and options (TAIEX futures, mini, micro, TAIEX o
    The account total applies **combination reductions**, matched contract by contract under TAIFEX's rules, and the screen lists the combinations it recognises:
    vertical spreads (short call and long put charge the strike difference × multiplier; long call and short put charge nothing), calendar spreads (max(underlying futures settlement margin × 10%, 2 × premium difference × multiplier)),
    futures with options (long futures with a short call, short futures with a short put, the option charging only its premium value; 1 TAIEX future with 4, 5 micro with 1),
-   and short straddles and strangles (max of both sides + the lower side's premium value + C value). Calendar spreads between futures months are not counted, and the way a broker splits combinations may differ.
+   short straddles and strangles (max of both sides + the lower side's premium value + C value), and **futures calendar spreads and TX/mini offsets** (a simplified estimate from the TAIFEX SPAN rules: mini and micro TAIEX join the TAIEX futures group with lots scaled by multiplier, net position × TAIEX settlement margin, plus long/short lots in different months × settlement margin × 30% (TAIEX, electronics, financials; 50% for others), converted to initial and maintenance margin; used only when lower). Inter-commodity credits (TAIEX vs electronics) and SPAN for options are not counted, and the way a broker splits combinations may differ.
    "Initial margin (alone)" in the positions table is that position's own figure, without the combination reduction
    **Risk indicator** = total equity ÷ (initial margin + long option value − short option value). When total equity is below the maintenance margin it warns roughly how much to add,
    and when the risk indicator is below 25% it warns that the broker may close positions for you. Products the margin table cannot match are marked * and left out of the total
@@ -31,6 +31,7 @@ Taiwan Futures Exchange futures and options (TAIEX futures, mini, micro, TAIEX o
   so closing does not record profit separately; each trade also records "Futures fee & tax". Deleting any trade recalculates profit and cash from the remaining trades
 - **Equity**: equity = account balance + unrealized futures P&L; total equity then adds long and subtracts short option value. "Futures (equity)" in the account overview,
   the total assets on the summary card and the asset trend all use it, and the margin account's money is no longer listed under cash. Initial and maintenance margin and the risk indicator follow the futures broker
+- **Yearly P&L**: one row per year with realized futures P&L, option premiums split into **buyer** (paid when buying to open, received when selling to close) and **seller** (received when selling to open, paid when buying to close), fees and tax, and the total. It goes by trade-date year on a cash basis (matching the cash ledger), so options still open count in the year the premium moved
 - Individuals' futures trading income is currently exempt from income tax, so the tax summary does not list it
 
 ---
