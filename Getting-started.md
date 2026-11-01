@@ -48,6 +48,16 @@ The desktop editions open a window, and closing the window ends the program. To 
 
 After you sign in, if the **Terms of Service or Privacy Policy has been updated**, a window first asks you to read and tick agreement (only the documents that changed); creating your first account works the same way. Choosing "Decline" only signs you out and **your data is not deleted**. Each document has its own version, which is not the app version.
 
+<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-legal-gate.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-legal-gate.png" alt="Accepting the Terms of Service and Privacy Policy" width="640"></a><br><sub>Accepting the Terms of Service and Privacy Policy（click the image to enlarge）</sub>
+
+**Registration**: after accepting, this computer's **owner** registers once with an email address: enter the address, click "Send code", and type in the 6-digit code from the email (valid for 10 minutes).
+Only the email address, the app version and the versions of the terms you accepted are sent — **your trades and holdings are never uploaded**. Other accounts do not need to register.
+If the registration service can't be reached, click "Register later" and finish under Manage → Settings → Registration.
+After registering, the app extends the licence automatically about every 7 days; if you have been offline for a long time (over 30 days) the main screen reminds you to verify your email again, and **everything keeps working**.
+Manage → Settings → Registration shows the email address and how long the licence is valid, and lets you verify again or change the address, or click "Delete registration data" to remove it from the registration service (you will be asked to register again at the next sign-in; if the licence has expired, verify again first, or email stocking.public@gmail.com from the address you registered with).
+
+<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-registration.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-registration.png" alt="The registration screen" width="640"></a><br><sub>The registration screen（click the image to enlarge）</sub>
+
 The first start asks you to create the first account; that account is the **owner** of this computer (see "Account and cash → Switching accounts").
 If it opens on the sign-in page instead of creating an account, this computer already has data (for example, you kept the data when uninstalling): sign in with an earlier account, or use "No account yet? Create one" to add another (a new account is not the owner).
 

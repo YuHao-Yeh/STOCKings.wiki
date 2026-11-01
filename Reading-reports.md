@@ -13,7 +13,7 @@
 11. [Funds](#funds)
 12. [Bonds](#bonds)
 13. [Warrants](#warrants)
-14. [Investment scope (Taiwan only or US only)](#investment-scope-taiwan-only-or-us-only)
+14. [Investment scope (only what you use)](#investment-scope-only-what-you-use)
 15. [Currency exchange calculator](#currency-exchange-calculator)
 16. [Backtest](#backtest)
 17. [Tax summary](#tax-summary)
@@ -448,12 +448,21 @@ For Taiwan call and put warrants (including bull/bear certificates), choose **Ta
 - **Terms adjustment reminder**: after the underlying goes ex-dividend the issuer adjusts the strike and exercise ratio. While the program is open it saves the official data for warrants held and not yet expired once a day; when it differs from what you entered, Data health lists it under "Warrant strike, ratio or expiry differs from the official data". Edit the warrant, press Fill from code and save so expiry settlement uses the latest terms
 - **Expiry reminder**: from the expiry date on, warrants still held are listed in Data health under "Expired warrants still held", and disappear once the expiry settlement is recorded
 
-## Investment scope (Taiwan only or US only)
+## Investment scope (only what you use)
 
-When you create an account you can tick the markets you operate in (Taiwan, US, both ticked by default), and change it later under **"Settings → Trading and reports → Investment scope"**.
-It governs only the "entrance": the markets available when adding an instrument, the market dropdown of the Calculator, and features that relate to one market only, such as the switch for dollar reports.
+When you create an account you can tick the markets you operate in (Taiwan stocks, US stocks, funds, bonds, futures and options — all ticked by default), and change it later under **"Settings → Trading and reports → Investment scope"**.
+It governs only the "entrance": for a market that is not ticked you cannot add instruments, and the tabs and features that only concern it are tucked away:
 
-Turning off a market you still hold **is not blocked and does not hide the holdings**: it first lists the stocks and foreign-currency cash you still hold for you to confirm,
+| Not ticked | Tucked away |
+| --- | --- |
+| Taiwan stocks | The IPO subscriptions, pledges, securities lending and live quotes tabs; the chips, disposition and attention, announcements, screener, movers and market pulse panels on the Market page; broker file and TDCC imports on the Data page |
+| US stocks | The switch for dollar reports; the Tiingo key and SEC contact in Settings |
+| Funds, bonds | Cannot be chosen when adding an instrument |
+| Futures and options | The Futures tab |
+
+Things both markets use — employee stock, cash accounts, exchange rates, reports — are not affected.
+
+Turning off a market you still hold **is not blocked and does not hide the holdings**: it first lists the stocks, foreign-currency cash and open futures you still hold for you to confirm,
 and those holdings and records still show and still count in total assets (otherwise total assets would be wrong); only that market no longer appears when adding. After they are sold, that market's items disappear completely.
 
 ## Currency exchange calculator
@@ -512,7 +521,7 @@ Saved settings are also in "Import / Export" ("Backtest scenarios", with instrum
   - Taiwan stocks: buying 0050 the same way (Yuanta Taiwan 50, the 50 largest by market value in Taiwan), compared with the **TAIEX total return index** (listed, dividends included, since 2003) and the **TPEx total return index** (OTC, dividends included, since 2006). An index cannot be bought, so it is treated as a reference line: no fees, and decimal units are allowed
   - US stocks: buying VOO the same way (Vanguard S&P 500 ETF, the 500 largest by market value in the US)
   - Only when the investment scope has both Taiwan and US is there an extra "buy the other market's index instead": a Taiwan backtest can see what buying VOO would have done (including exchange rate), and a US backtest (paying in TWD) can see what buying 0050 would have done
-- **My deposits all in 0050** — buys and sells 0050 on the days and amounts you really deposited and withdrew, side by side with the ledger's actual total assets and annualized return
+- **My trading vs. all in 0050** — shows whether your own picks and trades beat simply buying the market. It is **not** a fixed monthly amount: it buys 0050 on the days and amounts you really deposited (selling when you withdrew) and does nothing else; the table calls it "0050 (bought with my real deposits)". A last row, "My actual records", shows what the same money made with your own trading to date (the whole ledger, all broker accounts). Both put in almost the same money (the gap is fees and leftovers too small for one share), so the gap in return and XIRR is how your trading compares with buying the market. They put in different amounts at different times from the first-row monthly plan, so end values do not compare directly; to compare "the same monthly amount in a different fund", use the market benchmarks above
 
 **Which day is best to debit**: the same instrument, period and amount run once for each day 1 to 31 of the month (or each Monday to Friday), listing the best, worst, average and median,
 with how much each day is above or below the average drawn as bars. The differences are usually small (a few tenths of a percentage point) and reflect luck in that period; a different period may give a different result.
