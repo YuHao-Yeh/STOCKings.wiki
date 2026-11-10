@@ -1,12 +1,13 @@
 **On this page**
 
 1. [Market layout](#market-layout)
-2. [Scheduled AI tasks](#scheduled-ai-tasks)
-3. [Trading status and positioning](#trading-status-and-positioning)
-4. [Dispositions and alerts](#dispositions-and-alerts)
-5. [Company announcements](#company-announcements)
-6. [Screener](#screener)
-7. [Market pulse and sectors](#market-pulse-and-sectors)
+2. [US Treasury yield curve](#us-treasury-yield-curve)
+3. [Scheduled AI tasks](#scheduled-ai-tasks)
+4. [Trading status and positioning](#trading-status-and-positioning)
+5. [Dispositions and alerts](#dispositions-and-alerts)
+6. [Company announcements](#company-announcements)
+7. [Screener](#screener)
+8. [Market pulse and sectors](#market-pulse-and-sectors)
 
 
 "Market → Market". Taiwan stocks (listed and OTC) you want to follow without holding them. **Each account has its own**, not split by securities account.
@@ -15,18 +16,30 @@
 - **Each row**: close, change, change %, date, and a **mini trend** of the last 20 trading days (the dashed line is the first day's price; the colour follows the day's change). "Limit up" / "Limit down" lights up when the close hits the price limit (ordinary stocks and ETFs only)
 - **Institutions**: the latest day's institutional net buying in total (lots), with the 5-day total and the buying or selling streak below. Only data already stored is used: a "—" fills in once you open the stock's trading status by clicking its code (listed stocks have none in commercial mode)
 - **Several lists**: press "+ New list", type the **list's name** (e.g. "Watching", not a stock code) in the box and press "Create", then add stocks by code; the list is saved once you add the first one. "Delete this list" removes a list you no longer want together with its stocks (a list with nothing in it yet is simply dropped). A list also disappears when its last stock is removed (the default "Watchlist" always stays and cannot be deleted)
-- **Order**: ▲▼ on the right of each row; ✕ removes it
+- **Order**: ▲▼ on the right of each row; ✕ removes it (no reordering while filtering by colour)
+- **Colours**: the dot at the left of each row; click it to pick red, orange, yellow, green, blue, purple or gray, ✕ removes it. Once something is coloured a row of dots appears above the list; click one to see only that colour, "All" to see everything again
+- **Columns**: "Columns" lets you tick which columns to show (trend, close, change, change %, institutions, date); the stock is always shown. Each account remembers its own
+- **Export / import CSV**: "Export CSV" saves every list (with colours) in one file, "Import CSV" adds a file back; stocks already in a list are skipped and missing lists are created. The format is the same as "Watchlists" on the Import / Export page (list, symbol, quote symbol, name, colour); with a quote symbol (2330.TW, 6488.TWO) no lookup is needed, with only the code the app has to go online. Watchlists also travel with account and cloud backups
 - Prices are **daily closes, not live intraday quotes**. In commercial mode only the closes TWSE and TPEx publish each day are available, so a newly added stock's trend starts from the day you add it
 
 ## Market layout
 
-This page has ten panels: watchlist, trading status, dispositions and alerts, company announcements, screener, market pulse, sectors, top movers, sector moves and scheduled AI tasks, arranged the way you like.
+This page has eleven panels: watchlist, trading status, dispositions and alerts, company announcements, screener, market pulse, sectors, top movers, sector moves, scheduled AI tasks and the yield curve, arranged the way you like.
 
 - **Built-in layouts**: "Standard", "Positioning", "Sectors" and "Screening" in "Layouts" switch with one click (the screener is only in "Screening"; add it to other layouts from "Add a panel")
 - **Edit layout**: press "Edit layout" and each panel gets a toolbar: drag ⠿ (or press ◀ ▶) to reorder, ⅓ ½ ⅔ 1 for the width, ✕ to hide; hidden panels come back from "Add a panel" at the bottom. Widths only apply on wide screens; on narrow ones every panel takes a full row
 - **Layouts**: press "Layouts" to open the gallery. Built-in and saved layouts are drawn as thumbnail cards (blue: watchlist, green: trading status, yellow: market panels, grey: AI tasks); click one to apply it, and the one in use is outlined. Hover to see its panel list
 - **Save layout**: at the bottom of the gallery, give the current layout a name and optionally a marker, then press "Save layout" (the same name replaces the old one); the ✕ at the bottom right of a card deletes it
 - The layout is **each account's own preference**, kept on this computer like pinned stocks and column choices
+
+## US Treasury yield curve
+
+A panel on the market page (at the bottom of the standard layout). The Treasury yields published daily by the US Treasury, one line across the maturities (1 month to 30 years):
+
+- **Curves**: solid is the latest day, dashed a month ago, dotted a year ago, so you can see whether the whole curve moved up or down and whether the gap between short and long maturities widened. Maturities are evenly spaced (not in proportion to years) so the short end is readable
+- **Hover a maturity**: the three lines' yields for it are listed below (10 years when nothing is hovered)
+- **Spread**: the last 400 days of "10Y − 2Y" or "10Y − 3M"; negative is called an inversion (short rates above long) and is often watched as an economic signal
+- Fetched once a day and stored on this computer; offline it shows the stored data. There is no commercially usable daily yield curve open data for Taiwan government bonds, so only the US for now. For reference only, not investment advice
 
 ## Scheduled AI tasks
 
@@ -56,7 +69,7 @@ Below trading status (in the standard layout). Stocks under disposition and on t
 - **Under disposition**: each stock's disposition period, release day (the trading day after the end) and trading days left; "2-min matching" means orders are matched about every 2 minutes, and "Repeat" means a second disposition within 30 business days. Ones that have not started yet say "From …"
 - **The end date is recounted on the trading calendar**: announcements say a market closure postpones the end, so a typhoon closure announced later moves it back; it then says "Postponed by a closure (announced to …)"
 - **Ending soon**: dispositions ending within 3 or 5 trading days, or all of them
-- **Attention**: today's attention list (the reason in the exchange's own words); stocks already under disposition are marked. The app keeps a copy of the list each day it runs, and each stock then shows how many days in a row and how many times in the last 10 trading days it was listed (counted over the days collected; complete after 30)
+- **Attention**: today's attention list (the reason in the exchange's own words); stocks already under disposition are marked. The app keeps a copy of the list each day it runs, and each stock then shows how many days in a row and how many times in the last 10 trading days it was listed (counted over the days collected; complete after 30). A stock close to disposition shows how many more listed days would trigger it and which condition: clause 1 on 3 days in a row, or clauses 1–8 on 5 days in a row (exchange rules); 6 of 10 days and 12 of 30 days are based on news reports, marked as not yet confirmed, and only counted once 10 or 30 days are collected. It is only worked out from the rules; the exchange can also order a disposition on its own
 - On the right is the latest close and change (none for warrants and ETFs). It is what TWSE and TPEx publish each day; when a list cannot be fetched it says "Unavailable" rather than showing nothing
 
 ## Company announcements
@@ -75,6 +88,12 @@ In the "Screening" layout (or add it from "Add a panel"). Every common stock (li
 - **Conditions**: press "Conditions" and fill in a minimum and maximum for any column (blank means no limit); turnover is in hundreds of millions of NT$. The **volume ratio** is today's turnover divided by the previous 5 trading days' average; the app collects one day each day it runs, so it appears after 5 trading days. A stock with no value in a column you set (for example no P/E because of a loss) is left out
 - **Strategy**: high yield, revenue growth, low P/E or strong today fills in a set of conditions you can then adjust
 - You can also limit to listed or OTC, a sector, or search by code or name; choose the sort column on the right and ↓↑ for descending or ascending. The first 50 are shown, with a button for more
+- **Screen in one sentence** (the box at the top): e.g. "semiconductor stocks yielding over 5% with P/E under 15", then "Ask AI"; the AI you chose under Settings → Data sources turns it into the conditions below (market, industry, field ranges, sort, or a technical condition) and a line says what it set. The screening itself runs on this computer with public data; **only the sentence is sent**, no holdings, account or amounts, using your own AI quota. The AI may misread, so the conditions can be changed; if no AI is set up it says where to do that
+- **Scope**: the whole market or one watchlist (the screener has common stocks only, so ETFs and warrants in a list do not show)
+- **Technical**: choose the bar period (daily, weekly, monthly), a signal (close crosses above / below a moving average, KD golden / death cross, RSI below / above a level, MACD golden / death cross, the same as backtests) and "within the last bars" (1–10), get below 100 stocks with the other conditions, then press "Apply technical". Each stock needs its daily bars, so it can take a moment; stocks without data are counted. Press again after changing the conditions or the candidates
+- **My screens**: type a name and press "Save" to keep the scope, conditions, market, industry, search, sort and technical condition (same name replaces, up to 20), then pick it from "My screens"; typing a saved name shows a bin to delete it
+- **Table / Charts**: Charts shows one card per stock with the last 20 trading days' closes (24 at a time, more as you press "More"); click a card to see it in trading status
+- **Export CSV**: everything that matches, not only the 50 on screen
 - Click a code to see it in trading status. The data is TWSE and TPEx open data; it only filters and is not a recommendation
 
 ## Market pulse and sectors

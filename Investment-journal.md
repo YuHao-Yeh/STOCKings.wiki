@@ -12,7 +12,7 @@
 - **Find**: filter by instrument or tag at the top, or type to search titles, bodies, tags and symbols
 
 **Writing a note from a trade**: at the far right of each trade in "Trades" there is **"Write a note"** (a pen icon), which opens an entry linked to that trade with the instrument and date filled in;
-a trade you have written about shows the icon in the accent colour, and clicking again edits the latest entry. An entry linked to a trade takes its instrument from that trade; click the icon beside the link to remove the link.
+a trade you have written about shows the icon in the theme colour, and clicking again edits the latest entry. An entry linked to a trade takes its instrument from that trade; click the icon beside the link to remove the link.
 
 **Seen elsewhere**: "Stock detail" lists this instrument's entries at the bottom (you can write directly there too); the price chart in "Technical analysis" marks a dot on the day you wrote an entry,
 and when the mouse moves to that day the entry's title appears at the top (entries written on weekends or holidays are marked on the previous trading day).

@@ -62,17 +62,24 @@ a dividend from last year that you back-fill goes back into last year, and the b
 
 ## CMA and savings interest
 
-A **CMA** (cash management account) is a virtual fund account a broker gives you: you can transfer money in from **any bank**, with no need to tie to one designated bank, and you can open it online,
+A **CMA** (cash management account) is a virtual fund account a broker gives you: there is no need to open a settlement account at a designated bank; money moves in and out through **your own bank accounts linked with the broker** (only your own, linked accounts), and you can open it online,
 using it for settling cash trades, margin and short sales, regular investing and lending. In STOCKings it is simply a **cash account**, with nothing separate to learn.
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-cash-interest.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-cash-interest.png" alt="After clicking &quot;Demo CMA&quot;: the interest check" width="640"></a><br><sub>After clicking "Demo CMA": the interest check（click the image to enlarge）</sub>
 
 **Creating one**: "Add a cash account" under "Manage → Accounts". Choose **Kind** "CMA", or pick a broker directly from "Broker CMA plan"
-(Yuanta, Fubon, Capital, CTBC, KGI, Uni-President, Masterlink, Grand Cathay, Concord, SinoPac, Pocket), and it fills in the name and broker.
+(Shin Kong, Yuanta, Fubon, Capital, CTBC, KGI, Uni-President, Taishin (formerly Masterlink), Grand Cathay, Concord, SinoPac, Pocket), and it fills in the name and broker.
 The kind (settlement, CMA, bank savings, trust account, other) **is only a label**; changing it changes no numbers. The only exception is **Futures margin**: only it can record futures trades, and the account overview lists it under "Futures" (see "Futures and options").
 
 **How money moves in and out**: **transfer** from bank savings into the CMA ("Transfer" in the ledger, which needs two or more cash accounts), then link it to a securities account for settlement.
 **Enter the wire fee yourself**: whether a broker charges for transfers in and out across banks, and how much, differs and also changes, and STOCKings assumes nothing for any broker. If a transfer out is free enter 0.
+
+**Auto-debit when short**: some brokers let you agree that when the CMA is short on settlement day (T+2), the broker **debits the difference** from your linked bank account (for example a Yuanta CMA linked to your own bank account: on a regular-investment day the money moves in from the bank and is then debited).
+Pick that bank account under "**Auto-debit when short**" on the CMA (when adding it, or with the pencil in the cash account table, under the kind; only accounts in the same currency). Then:
+
+- On each day the CMA's balance goes negative (the **lowest** balance of the day: a plan debits the full amount in the morning and refunds in the afternoon, so the bank moves in the full 15,001, not the net; for a **regular-investment plan** this transfer is recorded for you when you confirm the period, at 08:30 that day and only the shortfall if the CMA already had money, so there is nothing to click; edit the transfer if the bank statement differs), "**Pending auto-debits**" appears at the top of the cash ledger: the day, the account it comes from and the amount (back to 0). If it matches the bank statement click "**Record as transfer**"; otherwise record the actual amount with "Transfer". Once recorded it is no longer listed
+- STOCKings **never records** the transfer for you; the bank statement decides the actual amount
+- The regular-investment "not enough money" warning counts the bank account's balance too
 
 **Recording interest**: in "Records → Cash ledger" choose "**Interest**" and enter the **amount actually credited** (with any withheld tax already deducted) and the date. For a foreign-currency account enter the original currency and that day's rate.
 The interest goes into that account and into returns, **not into principal**, as income like a dividend; it can be edited or deleted like a deposit.
@@ -117,7 +124,7 @@ The account menu at the top right switches between remembered accounts without s
 Accounts that are not the owner can see who the owner is (name and email) under "Manage → Account" and in the update-check note, so they know whom to ask to change a computer-wide setting or hand over ownership.
 "Remove everything" when uninstalling deletes every account's data and only the owner can do it. **The database's recovery key** can likewise be downloaded only by the owner and only reminds the owner (it opens the whole database and can reset any account's password).
 When the owner deletes their own account, the earliest-created account takes over (to give it to a specific person, hand it over first); the previous owner's **cloud backup connection and backup password, and the Open Exchange Rates app_id are cleared together** (their AI key and SEC email are deleted with the account anyway), and the new owner must set them again (so everyone's data does not keep being backed up to the previous person's cloud drive, nor use their paid quota).
-Each account keeps its own **appearance settings** (theme, accent colour, language and so on); when upgrading from an earlier version that had no per-account settings, the first account to sign in keeps the settings then on screen, and after changing them in that account they are independent.
+Each account keeps its own **appearance settings** (theme, theme colour, language and so on); when upgrading from an earlier version that had no per-account settings, the first account to sign in keeps the settings then on screen, and after changing them in that account they are independent.
 
 ---
 

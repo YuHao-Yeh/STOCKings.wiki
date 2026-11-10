@@ -23,7 +23,8 @@ Go to **"Records → Trades"** and use the "New trade" form at the top:
 2. **Side** — buy or sell
 3. **Trade date / time** — defaults to today and now. **You can back-date**, which is handy when you forgot to record something.
    When you change it to a past date, the time automatically becomes the 09:00 market open.
-   **Type the date directly**: `2026/1/5`, `2026-01-05` and `20260105` are all understood, and it is submitted only once complete; a wrong one gets a red frame
+   **Type the date directly**: `2026/1/5`, `2026-01-05` and `20260105` are all understood, and it is submitted only once complete; a wrong one gets a red frame.
+   Or click the calendar button at the right of the field and pick a day; click the month and year at the top to pick a month, and the year to pick a year (12 per page). **Time** fields use the 24-hour clock (e.g. `13:30`): type it, or click the clock button and pick the hour, then the minute (5-minute steps). Every date and time field works this way
 4. **Price** — the price per share. After choosing the instrument, the grey number in the field is this instrument's current price (the latest quote fetched, the fund NAV or the reference price you entered); it is only a hint, you fill in the real one
 5. **Number of shares** — one lot of Taiwan stock is 1,000 shares; fewer than 1,000 are odd lots, with a different fee calculation. US stocks accept decimals (fractional shares, for example the 0.5312 shares bought by a regular plan at a broker, up to 6 decimal places); Taiwan stocks are always whole shares
 6. **Fee discount** — `0.6` means 60% of the standard fee (a 40% discount). You can change the default in "Settings"

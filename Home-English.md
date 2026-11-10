@@ -39,7 +39,7 @@ the "STOCKings Illustrated Tutorial" (one screenshot per step for every feature)
 - **[Regular investing and dividend reinvestment](Regular-investing-and-dividend-reinvestment)** — automatic monthly buys, reinvesting dividends
 - **[Pledge loans](Pledge-loans)** — borrow against your holdings (general-purpose securities-backed loans)
 - **[Watchlist](Watchlist)** — Taiwan stocks you follow without holding them
-  - [Market layout](Watchlist#market-layout) · [Scheduled AI tasks](Watchlist#scheduled-ai-tasks) · [Trading status and positioning](Watchlist#trading-status-and-positioning) · [Dispositions and alerts](Watchlist#dispositions-and-alerts) · [Company announcements](Watchlist#company-announcements) · [Screener](Watchlist#screener) · [Market pulse and sectors](Watchlist#market-pulse-and-sectors)
+  - [Market layout](Watchlist#market-layout) · [US Treasury yield curve](Watchlist#us-treasury-yield-curve) · [Scheduled AI tasks](Watchlist#scheduled-ai-tasks) · [Trading status and positioning](Watchlist#trading-status-and-positioning) · [Dispositions and alerts](Watchlist#dispositions-and-alerts) · [Company announcements](Watchlist#company-announcements) · [Screener](Watchlist#screener) · [Market pulse and sectors](Watchlist#market-pulse-and-sectors)
 - **[Investment journal](Investment-journal)** — the reasons and lessons behind each decision
 - **[Futures and options](Futures-and-options)** — margin account, positions and equity
 

@@ -61,13 +61,15 @@ so next time you can leave it empty; **"Forget password"** beside it deletes it 
 
 ## Yuanta CMA statement (PDF)
 
+Only **Yuanta CMA** PDFs can be read for now, so this section appears only if you have a cash account of the broker CMA type; please record statements from other brokers or banks by hand. If you are willing to share a sample statement from another provider (with your name, account numbers and other personal details covered), write to stocking.public@gmail.com so support can be added later.
+
 The Yuanta app or website issues a "**transaction history**" PDF for the CMA (the broker only gives PDFs). At the bottom of "Records → Cash ledger", under
 **"Import a Yuanta CMA statement"**, choose the cash account to reconcile (the CMA by default) and the file; enter the password if it has one (it only opens the file and is not kept), then press **"Read and reconcile"**:
 
 - Each line is marked: **Recorded** (the ledger has the same kind with a close date and the same amount), **Can import**, **Not recorded** or **Skipped**
 - **Deposits, withdrawals and half-yearly interest** are plain cash: unrecorded ones can be ticked and imported with "Import ticked". Reading the file again shows them as "Recorded", so nothing is entered twice
 - **Dividends, compensation (lent-share dividends), lending income, share purchases, regular plans and sub-brokerage debits** are only checked: the CMA has just the net amount, without per-share amounts, ex-dates or trade details,
-  so a correct record cannot be built. Unrecorded ones say which page to add them on (Dividends, Lending, Trades, Regular investing). A regular plan is checked as that day's "debit − refund"
+  so a correct record cannot be built. Unrecorded ones say which page to add them on (Dividends, Lending, Trades, Regular investing). A regular plan's debit and refund are each matched to one line (an older single net line is checked as that day's "debit − refund")
 - At the top, the **closing balance in the PDF** is compared with the app's cash account balance on the same day; it also warns if the totals read do not match the PDF's totals line
 
 ## Dividend reconciliation (Ministry of Finance income data)
@@ -90,7 +92,7 @@ Three choices, then click **"Export"** once:
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-data-export.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-data-export.png" alt="Export" width="640"></a><br><sub>Export（click the image to enlarge）</sub>
 
-- **Records to export**: opens a tick list, all by default (accounts, instruments, subscriptions, employee grants, employee grant events, deferral ends, holding transfers, trades, margin repayments, dividends, splits, lending, pledge loans, pledge events, futures trades, cash, regular plans, backtest scenarios, journal), and you can select all, clear all or tick just a few
+- **Records to export**: opens a tick list, all by default (accounts, instruments, subscriptions, employee grants, employee grant events, deferral ends, holding transfers, trades, margin repayments, dividends, splits, lending, pledge loans, pledge events, futures trades, cash, regular plans, backtest scenarios, journal, watchlists), and you can select all, clear all or tick just a few
 - **Format**: an **Excel workbook** is one xlsx with a sheet per kind and is the most convenient to open in Excel; for **CSV**, ticking one kind downloads that one file, and two or more are packed into a zip with an explanation inside
 - **Headers**: see below
 
@@ -127,7 +129,7 @@ with no guessing of column names.
 **Order matters.** When importing everything back, follow this order:
 
 ```
-Accounts → Instruments → Subscriptions → Employee grants → Employee grant events → Deferral ends → Holding transfers → Trades → Margin repayments → Dividends → Splits → Lending → Pledge loans → Pledge events → Futures trades → Cash → Regular plans → Backtest scenarios → Journal
+Accounts → Instruments → Subscriptions → Employee grants → Employee grant events → Deferral ends → Holding transfers → Trades → Margin repayments → Dividends → Splits → Lending → Pledge loans → Pledge events → Futures trades → Cash → Regular plans → Backtest scenarios → Journal → Watchlists
 ```
 
 Trades need the symbol to find the instrument, and dividends use the shares held on the ex-date, so reversing the order fails.
