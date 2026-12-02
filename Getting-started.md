@@ -21,8 +21,9 @@ Data and program are kept apart: **if you keep the data when uninstalling and in
 | --- | --- | --- | --- |
 | Windows 10 / 11 | Installer | Run `STOCKings-Setup-version.exe` and follow the screens (no administrator rights needed), then open it from the Start menu or the desktop shortcut | `%APPDATA%\STOCKings` (type `%APPDATA%` in the File Explorer address bar) |
 | Windows 10 / 11 | Portable | Unzip, then double-click `STOCKings.exe` in the folder; you can carry it on a USB drive | the `data` folder next to it |
-| macOS | App | Open the `.dmg`, drag `STOCKings.app` onto the Applications folder next to it, then open it. Apple Silicon (M1 and later) uses `macos-arm64`, Intel uses `macos-x86_64` (Apple menu → "About This Mac", look at "Chip") | `~/Library/Application Support/STOCKings` |
+| macOS 12 or newer | App | Open the `.dmg`, drag `STOCKings.app` onto the Applications folder next to it, then open it. Apple Silicon (M1 and later) uses `macos-arm64`, Intel uses `macos-x86_64` (Apple menu → "About This Mac", look at "Chip") | `~/Library/Application Support/STOCKings` |
 | Linux (Ubuntu 24.04, Debian 13 or newer) | Installer (.deb) | `sudo apt install ./stockings_version_amd64.deb` (it installs the packages it needs), then open it from the applications menu; remove it with `sudo apt remove stockings` | `~/.local/share/STOCKings` |
+| Linux (Ubuntu 22.04, Debian 12) | Older-system edition | Use the two files with `legacy` in the name: `sudo apt install ./stockings_version_amd64-legacy.deb`, or the portable `STOCKings-version-linux-legacy-portable.zip` (install `gir1.2-webkit2-4.1 libgirepository-1.0-1 fonts-noto-cjk` first) | same as above |
 | Linux | Portable | Unzip and run `STOCKings` in the folder; the system needs WebKitGTK and a CJK font first (Ubuntu: `sudo apt install gir1.2-webkit2-4.1 libgirepository-2.0-0 fonts-noto-cjk`) | the `data` folder next to it |
 
 The desktop editions open a window, and closing the window ends the program. To see two screens at once, open the program again or click "New window" in the account menu at the top right.
@@ -50,15 +51,18 @@ After you sign in, if the **Terms of Service or Privacy Policy has been updated*
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-legal-gate.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-legal-gate.png" alt="Accepting the Terms of Service and Privacy Policy" width="640"></a><br><sub>Accepting the Terms of Service and Privacy Policy（click the image to enlarge）</sub>
 
-**Registration**: after accepting, this computer's **owner** registers once with an email address: enter the address, click "Send code", and type in the 6-digit code from the email (valid for 10 minutes).
-Only the email address, the app version and the versions of the terms you accepted are sent — **your trades and holdings are never uploaded**. Other accounts do not need to register.
-If the registration service can't be reached, click "Register later" and finish under Manage → Settings → Registration.
+**Registration**: the first time you open the app, you accept the terms and then register this computer's **owner**; only after that do you create the first account (the email and name are filled in for you). Two ways:
+- **Register with Google**: choose your Google account in the browser that opens and come back to STOCKings; if the account you then create has the same email, it is linked to that Google account so you can sign in with Google
+- **Email**: enter the address, click "Send code", and type in the 6-digit code from the email (valid for 10 minutes)
+
+The registration service keeps only the email address, the app version and the versions of the terms you accepted (registering with Google passes on Google's identity token so the service can confirm the email; it is not stored) — **your trades and holdings are never uploaded**. Other accounts do not need to register.
+If the registration service can't be reached, click "Register later" to create the account first and finish under Manage → Settings → Registration. Earlier versions created the account first and registered after signing in; an owner who has not registered yet still sees the registration screen after signing in.
 After registering, the app extends the licence automatically about every 7 days; if you have been offline for a long time (over 30 days) the main screen reminds you to verify your email again, and **everything keeps working**.
 Manage → Settings → Registration shows the email address and how long the licence is valid, and lets you verify again or change the address, or click "Delete registration data" to remove it from the registration service (you will be asked to register again at the next sign-in; if the licence has expired, verify again first, or email stocking.public@gmail.com from the address you registered with).
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-registration.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-registration.png" alt="The registration screen" width="640"></a><br><sub>The registration screen（click the image to enlarge）</sub>
 
-The first start asks you to create the first account; that account is the **owner** of this computer (see "Account and cash → Switching accounts").
+After the owner is registered you are asked to create the first account; that account is the **owner** of this computer (see "Account and cash → Switching accounts").
 If it opens on the sign-in page instead of creating an account, this computer already has data (for example, you kept the data when uninstalling): sign in with an earlier account, or use "No account yet? Create one" to add another (a new account is not the owner).
 
 <img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-register.png" alt="First launch: create an account. The account exists only on this computer"><br><sub>First launch: create an account. The account exists only on this computer</sub>
@@ -92,7 +96,7 @@ Only tick it on your own computer, never on a shared one.
 
 **After five wrong passwords in a row that account must wait five minutes before trying again** (the screen tells you how long is left; other accounts can still sign in). This stops programs from guessing passwords endlessly.
 If no account on this computer uses the email you typed, the page says so directly, with a "Create account" button next to it, and it does not count as a wrong attempt; so "Wrong password" means the email is right and the password is not. After too many unknown emails and new accounts in total (20), the page asks you to try again in 5 minutes; signing in with the right password still works meanwhile.
-Switching between signing in and creating an account clears the email and password (the "Create account" button next to "no account" keeps the email you typed); **creating an account asks for the password twice**, and nothing is created if the two differ.
+Switching between signing in and creating an account clears the email and password (the "Create account" button next to "no account" keeps the email you typed); **creating an account asks for the password twice**, and nothing is created if the two differ. While creating an account, fields filled in correctly turn green; a field with a problem turns red with the reason underneath (shown after you leave the field or press create; a mismatched confirmation shows as you type).
 
 **Password rules** (when creating an account, changing or resetting a password): at least 12 characters, mixing at least three of lowercase, uppercase, digits and symbols;
 it cannot be a common password, one repeated character or a run of characters (aaaa, 1234), and cannot contain the part of your email before the @ or your display name. While you type, the list underneath ticks off as you comply, and a **strength bar** (weak, fair, strong, very strong) shows an estimated brute-force time

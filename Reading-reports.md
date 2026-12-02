@@ -189,7 +189,10 @@ Two charts and two tables:
 Moving the mouse over a bar shows that year's numbers. **Click any year in the "Statistics by year" table** and
 the full detail for that year opens: all trades and dividends in it. Press Esc or click the background to close.
 
-The top right can switch to **quarters or months**, and the charts and tables follow. Which period a record falls in: trades by trade date, dividends by pay date, lending by settlement date.
+The top of the page can switch to **quarters or months**, and the charts and tables follow. Which period a record falls in: trades by trade date, dividends by pay date, lending by settlement date.
+With quarters or months you can **pick a year** next to the switch: months start on the latest year, January to December (for example how much each month paid in dividends); *All years* shows every period, with only the years on the axis (hover a bar to see which period it is). Months without records keep their place, so the spacing between bars is real time.
+
+<a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-yearly-month.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-yearly-month.png" alt="Income by month for one year" width="640"></a><br><sub>Income by month for one year（click the image to enlarge）</sub>
 
 Below are two more year-by-year charts (a group of bars per year, with a table underneath), worked out from the asset trend, in TWD, following the securities account chosen at the top:
 
@@ -344,25 +347,36 @@ Once a compared instrument is chosen, a "**Compare as**" menu appears next to it
 **Several charts on one page**
 
 The "**1 / 2 / 4 charts**" buttons at the right of the instrument row switch the layout. With several, each chart has its own instrument (remembered), and period, chart type and panes are shared;
-moving the mouse over one chart puts the crosshair and legend of the others on the same day, and dragging or zooming the date range moves them together (a chart in replay does not follow). Comparison and the stock info below are not shown with several charts; switch back to 1 chart for them.
+moving the mouse over one chart puts the crosshair and legend of the others on the same day, and dragging or zooming the date range moves them together (a chart in replay does not follow). Comparison, the summary card and the section bar are not shown with several charts; switch back to 1 chart for them.
 
-**Stock info (below the price chart)**
+**Summary card and section bar**
+
+Below the instrument row is a **summary card**: the latest close and change, previous close, open, day's range, 52-week range, volume and 3-month average volume, PE, PB, trailing four-quarter EPS, dividend yield, and the last and next ex-dividend (date and cash per share). Everything comes from data the app already has: Taiwan stocks use the source's PE, PB and yield; for US stocks PE is close ÷ trailing four-quarter EPS and yield is the last 12 months of cash dividends ÷ close. A figure that is not available shows —.
+
+Below the card is a **section bar** (it stays at the top of the window when you scroll): Chart, Profile, AI summary, Technical overview, River chart, Valuation history, Monthly revenue, Financials, Profitability, Major holders, (Holdings for ETFs), Seasonality, Dividend history. Only one section is shown at a time, so there is no scrolling down to find it.
+
+**Stock info (the sections of the bar)**
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-chart-info.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-chart-info.png" alt="Stock info" width="640"></a><br><sub>Stock info（click the image to enlarge）</sub>
 
 | Tab | Contents |
 | --- | --- |
-| Profile | Company name, industry, chairman, general manager, founding and listing dates, paid-in capital, shares issued, website (none for ETFs; an ETF opens on Holdings instead) |
+| Profile | Company name, industry, chairman, general manager, founding and listing dates, paid-in capital, shares issued, website (none for ETFs; see Holdings for their constituents) |
 | AI summary | Turns this stock's recent numbers into a paragraph, see below |
 | Technical overview | Sums up the daily candles and institutional flows: a status (overheated, below trend, turning up from low, uptrend, range-bound), the bull / bear balance (7 checks, each listed as bull or bear), a radar of five scores (trend, momentum, volume, volatility, institutions, each with how it is calculated) plus an overall score, the 3 nearest support and resistance levels (moving averages, Bollinger bands, 20 / 60-day highs and lows), and a 120-day volume profile (how much traded in each price range, estimated from daily data); Taiwan stocks also get an **institutional cost (estimate)** (the lot-weighted average price of the days foreign investors, investment trusts and all three bought on net over 60 days, and how far the close is from it) and **market sentiment** (margin and short balances with their 5 / 20-day change, the short / margin ratio, and how many stocks rose, were flat or fell). It only describes the current state, with no forecasts or probabilities; US stocks have no institutional data, so those items are skipped |
 | River chart | The black line is the closing price and the coloured lines are "EPS × a number of multiples" (the multiples are the 10 / 30 / 50 / 70 / 90th percentiles of this stock's own historical P/E), showing where the price sits in its own history. It can switch to a price-to-book version. The default is the last 5 years |
+| Valuation history | The last 8 quarters, one column each: quarter-end close, trailing four-quarter EPS, PE, PB, dividend yield, net margin, ROE (trailing four quarters). Taiwan stocks use the source's PE, PB and yield for that day; for US stocks PE is the quarter-end close ÷ trailing four-quarter EPS, and a loss has no PE |
 | Monthly revenue | A bar chart of the last 24 months of revenue with the year-on-year rate; the table lists revenue, YoY (against the same month last year) and MoM (against the previous month) |
-| Financial statements | A chart of revenue and EPS each quarter; the table has revenue, gross profit, operating income, pre-tax profit, net profit, EPS, and assets, liabilities and equity. It can switch to annual (four quarters summed) |
+| Financial statements | The table has revenue, gross profit, operating income, pre-tax profit, net profit, EPS, and assets, liabilities and equity. **Tick an item at the left of the table to add it to the bar chart above** (revenue and net profit by default; EPS has a different unit and is not charted); switching to annual changes both the chart and the table to years (four quarters summed) |
 | Profitability | The trend of gross margin, operating margin and net margin; the table also has ROE, ROA (last four quarters), debt ratio, current ratio and last four quarters' EPS |
 | Large holders | The share held by TDCC's holders of 1,000 lots or more and by small holders under 100 lots. TDCC publishes once a week, and the trend accumulates weekly from when you start using it |
 | Holdings (ETFs only) | The ETF's constituents: open the holdings list on the ETF's page at the issuer's website, copy the whole table and paste it (or choose a CSV file), enter the issuer's data date and import. It needs a code column and a weight column; with share counts only, weights are worked out from the latest closes. Then see **Holdings** (weight and shares; constituents you also hold are highlighted, and if you hold the ETF each row shows how much you hold through it) and **Industries** (listed / OTC by industry as bars from largest to smallest; cash, futures and overseas stocks go to "Other"). The line above says how many you hold directly and their combined weight in the ETF. The exchanges publish no constituent data that may be used commercially, so you import it yourself; importing again replaces the list |
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-chart-etf-industries.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-chart-etf-industries.png" alt="ETF holdings: how many constituents you hold directly and their weight, with listed / OTC industry bars (demo data)" width="640"></a><br><sub>ETF holdings: how many constituents you hold directly and their weight, with listed / OTC industry bars (demo data)（click the image to enlarge）</sub>
+
+**Seasonality**: the average change of each calendar month over the years (bar chart), and below it a year-by-month table of changes (the bigger the rise or fall, the darker the colour, which follows your gain/loss colour setting); the top four rows are each month's up / down count, win rate, average and median, and the right column is the full year. Switch between 3, 5, 10 years or all. It uses adjusted month-end closes, so dividends and splits are not counted as drops; the current month runs to the latest day. It only describes the past and is not investment advice.
+
+**Dividend history**: one bar per ex-date, cash dividend at the bottom and stock dividend stacked on top (left axis, per share); the line is the cash yield of that payout (cash per share ÷ close on the day before the ex-date, right axis). Hover over a bar to see that payout; "Show details" lists every payout and its source. Dividends come from your own records, the ex-dividend notices saved on this computer, and the history sources allowed in the current mode (standard mode: FinMind for Taiwan, Tiingo or Yahoo for US); commercial mode has only the first two, so it only covers periods you held the stock or after collection started. Payouts not yet ex-dividend are marked * and use the latest close; for stocks with a split, payouts before the split have no yield.
 
 How the **AI summary** is made: the program first works out the recent facts (price change, moving averages, KD, RSI, P/E against its historical median, monthly revenue, institutional net buying and selling,
 margin, large-holder share), and then asks an AI to write those facts as a paragraph. It **only describes; it does not predict or give buy or sell advice**,
@@ -405,7 +419,7 @@ The paragraph and the bullet points use the interface language (Settings → lan
 All dividends and stock dividends, and the **dividend calendar** (at the bottom of the "Instruments" page) —
 twelve months of the year, showing which instruments pay in each month, with this month highlighted.
 
-**Upcoming ex-dividend**: Taiwan holdings going ex-dividend or ex-rights in the next 30 days are listed on "Dashboard" and above the dividend calendar, with the ex-date, the **last buy date** (the business day before the ex-date — you get the dividend only if you still hold at that day's close), cash and stock dividend per share, and the estimated amount and shares based on what you hold now. The data comes from the TWSE and TPEx ex-rights/ex-dividend forecast (fetched once a day while the program is open); actual amounts follow the company announcement, and you record the dividend from Corporate action reminders once it is paid, as usual. Nothing is shown when nothing is coming up.
+**Upcoming ex-dividend**: Taiwan holdings going ex-dividend or ex-rights in the next 30 days are listed on "Dashboard" and above the dividend calendar, with the ex-date, the **last buy date** (the business day before the ex-date — you get the dividend only if you still hold at that day's close), cash and stock dividend per share, and the estimated amount and shares based on what you hold now. The data comes from the TWSE and TPEx ex-rights/ex-dividend forecast (fetched once a day while the program is open); actual amounts follow the company announcement. Entries where the forecast has only the date and no amount yet (common for ETFs) are still listed, with "Amount not announced" as the cash per share;  you record the dividend from Corporate action reminders once it is paid, as usual. Nothing is shown when nothing is coming up.
 
 Below it, **Declared, not yet ex-dividend** lists dividends in the TWSE listed-company dividend distribution data that the board or shareholders have passed but that are not yet in the forecast (and not recorded), with the period, board date, status, cash and stock dividend per share and the estimate from your current holdings — usually months before the forecast. Listed companies only (no ETFs or TPEx stocks), passed within the last 270 days; for quarterly payers each ex-dividend clears the earliest one. Stock details also show **Declared dividends** above the dividends, with the latest distributions of that stock. This data is also fetched once a day while the program is open and starts from the day collection began.
 
@@ -425,7 +439,7 @@ Exchange rates are each day's closing reference prices, not a bank's buying and 
 ## Calculator
 
 **Nothing is recorded**; it is purely a calculation for you. Enter the shares, the buy price and the sell price, and
-it immediately works out the fees, transaction tax, break-even and net profit.
+it immediately works out the fees, transaction tax, break-even and net profit. Picking an instrument fills in its current price as the buy price (you can change it). The fee discount starts at the default discount from Settings for Taiwan and at no discount for US stocks (both editable); US amounts show cents, and an extra rate field (live rate by default, change it to your broker's rate) converts the holding cost, proceeds and net profit to TWD.
 
 <a href="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-simulator.png"><img src="https://raw.githubusercontent.com/wiki/YuHao-Yeh/STOCKings/images/en-simulator.png" alt="Market → Calculator" width="640"></a><br><sub>Market → Calculator（click the image to enlarge）</sub>
 
